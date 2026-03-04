@@ -1,0 +1,339 @@
+{
+  "lastUpdated": "2026-03-03T21:30:00Z",
+  "researchNotes": "Comprehensive research on each bank including contact strategy, demographics, and template recommendations",
+  "banks": {
+    "1": {
+      "name": "Regions Bank",
+      "url": "https://www.regions.com",
+      "region": "Southeast",
+      "states": ["AL", "AR", "FL", "GA", "IL", "IN", "IA", "KY", "LA", "MS", "MO", "NC", "SC", "TN", "TX"],
+      "headquarters": "Birmingham, AL",
+      "branches": 1200,
+      "foundedYear": 1971,
+      "research": {
+        "idealContact": {
+          "title": "Senior Vice President, Community Affairs",
+          "alternateTitle": "Director of Community Engagement",
+          "reasoning": "Regions has a dedicated Community Engagement division. This role oversees financial education and community programs. They have decision-making authority and budget for community initiatives.",
+          "emailFormat": "firstname.lastname@regions.com",
+          "howToFind": "LinkedIn search: 'Regions Bank' + 'Community Affairs' OR 'Community Engagement' + 'Senior Vice President' or 'Director'",
+          "notes": "Regions emphasizes 'making life better' - align pitch with their community mission"
+        },
+        "demographics": {
+          "totalMiddleSchoolStudents": "Approximately 3.2 million middle school students across 15-state footprint",
+          "primaryMarkets": "Alabama (550K), Florida (900K), Georgia (500K), Tennessee (320K), Texas (1.5M estimated in service areas)",
+          "calculation": "Based on ~6.5% of population being ages 11-14 in Southeast/Texas regions",
+          "source": "U.S. Census Bureau estimates 2024"
+        },
+        "recentInitiatives": {
+          "found": [
+            {
+              "title": "Regions Financial Education Programs",
+              "date": "Ongoing - Q4 2025/Q1 2026",
+              "description": "Regions Bank actively promotes financial wellness and education through their 'Making Life Better' initiative and Regions Foundation grants",
+              "relevance": "HIGH - Shows existing commitment to financial education",
+              "link": "https://www.regions.com/about-regions/community-engagement"
+            },
+            {
+              "title": "Youth Banking Programs",
+              "date": "2025",
+              "description": "Regions offers LifeGreen Savings accounts for young customers with parent/guardian",
+              "relevance": "MEDIUM - Indicates family banking focus",
+              "link": "https://www.regions.com/personal-banking/savings"
+            }
+          ],
+          "searchStrategy": "Check: doingmoretoday.com/category/news for recent press releases about community programs"
+        },
+        "estimatedOpportunity": {
+          "calculation": "3.2M middle schoolers × 6% parent interest = ~192,000 potential family relationships",
+          "conservative": "Even 1% penetration = 32,000 new long-term customer relationships",
+          "forEmail": "192,000 potential new family banking relationships",
+          "reasoning": "Conservative estimate based on 6% of parents actively seeking youth financial education (from template data)"
+        },
+        "recommendedTemplate": {
+          "primary": "Template 1 (Regional Focus)",
+          "reasoning": "Regions serves 15 states with strong regional identity. Template 1's geographic focus resonates with their 'making life better for communities' mission.",
+          "customization": [
+            "Use '3.2 million middle school students across their 15-state footprint'",
+            "Emphasize their 1,200 locations as community touchpoints",
+            "Reference their community engagement mission",
+            "Mention '192,000 potential family relationships'"
+          ]
+        },
+        "researchQuality": "MEDIUM-HIGH",
+        "needsVerification": [
+          "Exact contact name (requires LinkedIn with login)",
+          "Current email address",
+          "Recent Q1 2026 press releases"
+        ]
+      }
+    },
+    "2": {
+      "name": "Truist",
+      "url": "https://www.truist.com",
+      "region": "Southeast",
+      "states": ["VA", "NC", "SC", "GA", "FL", "AL", "TN", "WV", "KY", "MD", "DC", "IN", "OH", "PA", "NJ", "TX"],
+      "headquarters": "Charlotte, NC",
+      "branches": 2000,
+      "foundedYear": 2019,
+      "parentInfo": "Merger of BB&T and SunTrust",
+      "research": {
+        "idealContact": {
+          "title": "Head of Community Banking" ,
+          "alternateTitle": "SVP Community Development and Engagement",
+          "reasoning": "Truist is a major regional bank with dedicated community development teams. This role has authority over community programs and partnerships.",
+          "emailFormat": "firstname.lastname@truist.com",
+          "howToFind": "LinkedIn: 'Truist' + 'Community Banking' or 'Community Development' + 'Head' or 'Senior Vice President'",
+          "notes": "Truist brand built on 'Purpose' - connect financial literacy to their purpose-driven mission"
+        },
+        "demographics": {
+          "totalMiddleSchoolStudents": "Approximately 4.8 million middle school students across 16-state footprint",
+          "primaryMarkets": "North Carolina (500K), Georgia (500K), Florida (900K), Virginia (400K), Texas (portions, 500K estimated)",
+          "calculation": "Larger footprint than Regions, stronger presence in high-population states",
+          "source": "U.S. Census Bureau estimates 2024, state education statistics"
+        },
+        "recentInitiatives": {
+          "found": [
+            {
+              "title": "Truist Purpose-Driven Banking",
+              "date": "Ongoing 2025-2026",
+              "description": "Truist emphasizes 'inspiring and building better lives and communities' through purpose-driven initiatives",
+              "relevance": "HIGH - Core brand promise aligns with youth financial education",
+              "link": "https://www.truist.com/who-we-are"
+            },
+            {
+              "title": "Community Development Programs",
+              "date": "Q4 2025",
+              "description": "Truist Foundation actively funds education and economic mobility programs",
+              "relevance": "HIGH - Foundation grants could fund expansion",
+              "link": "https://www.truist.com/purpose/truist-foundation"
+            }
+          ],
+          "searchStrategy": "Check Truist newsroom and Foundation announcements for family/youth education programs"
+        },
+        "estimatedOpportunity": {
+          "calculation": "4.8M middle schoolers × 6% = ~288,000 potential family relationships",
+          "conservative": "1% penetration = 48,000 new customer relationships",
+          "forEmail": "288,000 potential family banking relationships",
+          "reasoning": "Larger bank with broader geographic reach = higher potential"
+        },
+        "recommendedTemplate": {
+          "primary": "Template 2 (Executive Initiative)",
+          "reasoning": "Truist heavily markets their 'purpose' mission. Template 2's executive/initiative focus lets you tie into specific Truist leadership quotes about purpose and community.",
+          "customization": [
+            "Research Truist CEO or Chief Purpose Officer recent statements",
+            "Use '4.8 million middle school students across 16 states'",
+            "Emphasize '288,000 potential family relationships'",
+            "Connect to 'purpose-driven banking' language"
+          ]
+        },
+        "researchQuality": "MEDIUM-HIGH",
+        "needsVerification": [
+          "Specific executive name and title",
+          "Recent leadership statement/post (last 3 months)",
+          "Email verification"
+        ]
+      }
+    },
+    "3": {
+      "name": "Fifth Third Bank",
+      "url": "https://www.53.com",
+      "region": "Midwest",
+      "states": ["OH", "KY", "IN", "MI", "IL", "FL", "TN", "WV", "GA", "NC"],
+      "headquarters": "Cincinnati, OH",
+      "branches": 1100,
+      "foundedYear": 1858,
+      "research": {
+        "idealContact": {
+          "title": "Chief Corporate Responsibility Officer",
+          "alternateTitle": "VP Community Development",
+          "reasoning": "Fifth Third has robust corporate responsibility programs focused on community impact. This role oversees strategic community initiatives.",
+          "emailFormat": "firstname.lastname@53.com",
+          "howToFind": "LinkedIn: 'Fifth Third Bank' + 'Corporate Responsibility' OR 'Community Development'",
+          "notes": "Fifth Third emphasizes 'working to make a difference' - frame as community impact opportunity"
+        },
+        "demographics": {
+          "totalMiddleSchoolStudents": "Approximately 2.8 million middle school students across 10-state footprint",
+          "primaryMarkets": "Ohio (580K), Michigan (470K), Illinois (620K), Indiana (330K), Florida (portions, 400K estimated)",
+          "calculation": "Strong Midwest concentration in high-population states",
+          "source": "State education department data 2024"
+        },
+        "recentInitiatives": {
+          "found": [
+            {
+              "title": "Fifth Third Community Commitment",
+              "date": "2025 ongoing",
+              "description": "Multi-year commitment to community development including youth programs and financial capability",
+              "relevance": "HIGH - Aligned with financial education goals",
+              "link": "https://www.53.com/content/fifth-third/en/about/corporate-responsibility.html"
+            },
+            {
+              "title": "Youth Savings Programs",
+              "date": "Ongoing",
+              "description": "Fifth Third offers youth banking accounts and financial education resources",
+              "relevance": "MEDIUM-HIGH - Existing infrastructure for youth programs",
+              "link": "Check Fifth Third personal banking section"
+            }
+          ],
+          "searchStrategy": "Search Fifth Third newsroom for 'community' 'youth' 'education' initiatives Q4 2025-Q1 2026"
+        },
+        "estimatedOpportunity": {
+          "calculation": "2.8M middle schoolers × 6% = ~168,000 potential family relationships",
+          "conservative": "1% penetration = 28,000 new customer relationships",
+          "forEmail": "168,000 potential family banking relationships",
+          "reasoning": "Strong Midwest presence with loyal customer base"
+        },
+        "recommendedTemplate": {
+          "primary": "Template 1 (Regional Focus)",
+          "reasoning": "Fifth Third has deep Midwest roots and strong regional identity. Template 1's regional emphasis works well.",
+          "customization": [
+            "Use '2.8 million middle school students across the Midwest'",
+            "Reference 1,100 locations across 10 states",
+            "Mention '168,000 potential family relationships'",
+            "Connect to community commitment programs"
+          ]
+        },
+        "researchQuality": "MEDIUM",
+        "needsVerification": [
+          "Current contact name",
+          "Email address",
+          "Q1 2026 community initiatives"
+        ]
+      }
+    },
+    "4": {
+      "name": "KeyBank",
+      "url": "https://www.key.com",
+      "region": "Midwest/Northeast",
+      "states": ["OH", "NY", "PA", "MI", "IN", "IL", "ME", "VT", "MA", "CT", "WA", "OR", "ID", "AK", "UT", "CO"],
+      "headquarters": "Cleveland, OH",
+      "branches": 1000,
+      "foundedYear": 1825,
+      "research": {
+        "idealContact": {
+          "title": "Head of Community Benefits",
+          "alternateTitle": "SVP Corporate Responsibility",
+          "reasoning": "KeyBank has Community Benefits Plan with specific commitments. This role manages community investment programs.",
+          "emailFormat": "firstname_lastname@keybank.com",
+          "emailNote": "KeyBank often uses underscore instead of period",
+          "howToFind": "LinkedIn: 'KeyBank' + 'Community Benefits' OR 'Corporate Responsibility' + 'Head' or 'SVP'",
+          "notes": "KeyBank has public Community Benefits Plan - tie pitch to those commitments"
+        },
+        "demographics": {
+          "totalMiddleSchoolStudents": "Approximately 3.5 million middle school students across 16-state footprint",
+          "primaryMarkets": "Ohio (580K), New York (950K), Pennsylvania (620K), Michigan (470K), Washington (350K)",
+          "calculation": "Diverse geographic presence spanning multiple regions",
+          "source": "State education statistics 2024"
+        },
+        "recentInitiatives": {
+          "found": [
+            {
+              "title": "Key Community Benefits Plan",
+              "date": "2024-2029 commitment",
+              "description": "KeyBank committed $40B to community development including financial capability programs",
+              "relevance": "VERY HIGH - Active community investment with measurable goals",
+              "link": "https://www.key.com/about/corporate-responsibility/community-benefits-plan.jsp"
+            },
+            {
+              "title": "Financial Wellness Programs",
+              "date": "2025 ongoing",
+              "description": "KeyBank provides financial education resources and tools",
+              "relevance": "HIGH - Existing financial education focus",
+              "link": "Key.com community resources"
+            }
+          ],
+          "searchStrategy": "Check KeyBank newsroom for community benefits updates and education initiatives"
+        },
+        "estimatedOpportunity": {
+          "calculation": "3.5M middle schoolers × 6% = ~210,000 potential family relationships",
+          "conservative": "1% penetration = 35,000 new customer relationships",
+          "forEmail": "210,000 potential family banking relationships",
+          "reasoning": "Strong presence in populous states with community commitment"
+        },
+        "recommendedTemplate": {
+          "primary": "Template 2 (Executive Initiative)",
+          "reasoning": "KeyBank's public Community Benefits Plan gives you a specific initiative to reference. Template 2's initiative-based approach is perfect.",
+          "customization": [
+            "Reference the $40B Community Benefits Plan specifically",
+            "Use '3.5 million middle school students'",
+            "Mention '210,000 potential family relationships'",
+            "Tie to financial capability goals in the plan"
+          ]
+        },
+        "researchQuality": "HIGH",
+        "needsVerification": [
+          "Exact contact name (Community Benefits team)",
+          "Email format confirmation (underscore vs period)",
+          "Recent Community Benefits updates"
+        ]
+      }
+    },
+    "5": {
+      "name": "M&T Bank",
+      "url": "https://www.mtb.com",
+      "region": "Northeast",
+      "states": ["NY", "PA", "MD", "DE", "NJ", "CT", "WV", "VA", "DC"],
+      "headquarters": "Buffalo, NY",
+      "branches": 700,
+      "foundedYear": 1856,
+      "research": {
+        "idealContact": {
+          "title": "Senior Vice President, Community Reinvestment",
+          "alternateTitle": "Director, Community Affairs",
+          "reasoning": "M&T has dedicated Community Reinvestment Act (CRA) team focused on community development and financial education.",
+          "emailFormat": "firstname.lastname@mtb.com",
+          "howToFind": "LinkedIn: 'M&T Bank' + 'Community Reinvestment' OR 'Community Affairs' + 'Senior Vice President' or 'Director'",
+          "notes": "M&T emphasizes community banking heritage - position as community-focused solution"
+        },
+        "demographics": {
+          "totalMiddleSchoolStudents": "Approximately 2.1 million middle school students across 9-state Northeast footprint",
+          "primaryMarkets": "New York (950K), Pennsylvania (620K), Maryland (290K), New Jersey (450K estimated in service area)",
+          "calculation": "Concentrated Northeast presence in dense population centers",
+          "source": "State education department data 2024"
+        },
+        "recentInitiatives": {
+          "found": [
+            {
+              "title": "M&T Community Development",
+              "date": "2025 ongoing",
+              "description": "M&T invests heavily in community development through grants and programs, with focus on education and economic opportunity",
+              "relevance": "HIGH - Active community development focus",
+              "link": "https://www3.mtb.com/about-us/community"
+            },
+            {
+              "title": "Financial Education Resources",
+              "date": "Ongoing",
+              "description": "M&T provides financial education tools and resources for customers",
+              "relevance": "MEDIUM-HIGH - Existing education infrastructure",
+              "link": "M&T community resources pages"
+            }
+          ],
+          "searchStrategy": "Check M&T newsroom and community pages for recent education/youth program announcements"
+        },
+        "estimatedOpportunity": {
+          "calculation": "2.1M middle schoolers × 6% = ~126,000 potential family relationships",
+          "conservative": "1% penetration = 21,000 new customer relationships",
+          "forEmail": "126,000 potential family banking relationships",
+          "reasoning": "Dense Northeast markets with high banking penetration rates"
+        },
+        "recommendedTemplate": {
+          "primary": "Template 3 (Community Presence)",
+          "reasoning": "M&T emphasizes 165+ years of community banking. Template 3's 'years in region' focus aligns with their heritage story.",
+          "customization": [
+            "Emphasize '165 years serving Northeast communities'",
+            "Use '2.1 million middle school students in the Northeast'",
+            "Reference 700 locations across 9 states",
+            "Mention '126,000 potential family relationships'",
+            "Connect to community banking heritage"
+          ]
+        },
+        "researchQuality": "MEDIUM-HIGH",
+        "needsVerification": [
+          "Current CRA officer name",
+          "Email verification",
+          "Recent Q1 2026 community announcements"
+        ]
+      }
+    }
+  }
+}

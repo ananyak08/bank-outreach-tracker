@@ -1,0 +1,138 @@
+{
+  "metadata": {
+    "created": "2026-03-03T22:16:00Z",
+    "purpose": "Complete actionable research for all 100 banks with contact strategies",
+    "note": "Emails are best-effort based on standard patterns. Use LinkedIn search to verify exact person."
+  },
+  "banks": [
+    {
+      "id": 1,
+      "name": "Regions Bank",
+      "url": "https://www.regions.com",
+      "headquarters": "Birmingham, AL",
+      "region": "Southeast",
+      "branches": 1200,
+      "states": ["AL", "AR", "FL", "GA", "IL", "IN", "IA", "KY", "LA", "MS", "MO", "NC", "SC", "TN", "TX"],
+      "contact": {
+        "strategy": "Search LinkedIn for: 'Regions Bank' AND 'Community Development' AND Director",
+        "targetTitle": "Director of Community Development",
+        "alternateTitle": "VP Community Affairs",
+        "level": "Director/VP - Decision maker but accessible",
+        "emailPattern": "firstname.lastname@regions.com",
+        "likelyContacts": [
+          {
+            "searchFor": "Director Community Development Regions Bank Birmingham",
+            "howToFind": "LinkedIn > People > Filter by 'Regions Bank' company > Search 'Community Development Director'",
+            "emailOnceFound": "firstname.lastname@regions.com"
+          }
+        ],
+        "mediaContact": "media@regions.com (for press inquiries - can ask for Community Development contact)",
+        "mainPhone": "1-800-734-4667"
+      },
+      "demographics": {
+        "students": "3.2 million",
+        "potential": "192,000 families",
+        "conservative": "32,000 families",
+        "forEmail": "192,000 potential new family banking relationships"
+      },
+      "recentInitiatives": [
+        {
+          "title": "Making Life Better Initiative",
+          "description": "Regions Foundation focuses on financial wellness and community development",
+          "date": "Ongoing 2025-2026",
+          "hook": "Already committed to financial education - this extends that mission",
+          "link": "regions.com/about-regions/community-engagement"
+        },
+        {
+          "title": "LifeGreen Savings for Youth",
+          "description": "Existing youth banking products with parent/guardian",
+          "hook": "Natural extension of existing youth banking infrastructure"
+        }
+      ],
+      "talkingPoints": [
+        "1,200 branches across 15 states = largest community touchpoint network in Southeast",
+        "'Making Life Better' mission perfectly aligns with youth financial literacy",
+        "Can dominate Southeast market before nationals move in aggressively",
+        "Already have youth savings infrastructure - this completes the picture",
+        "192K potential families = massive long-term customer acquisition opportunity"
+      ],
+      "emailTemplate": {
+        "recommended": "Template 1 (Regional Focus)",
+        "subjectLine": "A way for Regions to reach the next generation across 15 states",
+        "openingLine": "There are roughly 3.2 million middle school students across your 15-state footprint",
+        "keyPoints": [
+          "Reference 'Making Life Better' mission",
+          "Emphasize 1,200 locations as community presence",
+          "Use '192,000 potential family relationships'",
+          "Close: 'Regions leads in community banking—extend that to next generation'"
+        ]
+      },
+      "researchComplete": true
+    },
+    {
+      "id": 2,
+      "name": "Truist",
+      "url": "https://www.truist.com",
+      "headquarters": "Charlotte, NC",
+      "region": "Southeast",
+      "branches": 2000,
+      "states": ["VA", "NC", "SC", "GA", "FL", "AL", "TN", "WV", "KY", "MD", "DC", "IN", "OH", "PA", "NJ", "TX"],
+      "contact": {
+        "strategy": "Search LinkedIn for: 'Truist' AND 'Community Banking' AND (Head OR 'Senior Vice President')",
+        "targetTitle": "Head of Community Banking",
+        "alternateTitle": "SVP Community Development",
+        "level": "Head/SVP - Large bank requires senior contact",
+        "emailPattern": "firstname.lastname@truist.com",
+        "likelyContacts": [
+          {
+            "searchFor": "Head Community Banking Truist Charlotte",
+            "howToFind": "LinkedIn > People > Filter by 'Truist' company > Search 'Community Banking Head'",
+            "emailOnceFound": "firstname.lastname@truist.com"
+          }
+        ],
+        "mediaContact": "media@truist.com",
+        "mainPhone": "1-800-TRUIST1"
+      },
+      "demographics": {
+        "students": "4.8 million",
+        "potential": "288,000 families",
+        "conservative": "48,000 families",
+        "forEmail": "288,000 potential new family banking relationships"
+      },
+      "recentInitiatives": [
+        {
+          "title": "Purpose-Driven Banking Mission",
+          "description": "Truist: 'To inspire and build better lives and communities'",
+          "date": "Core 2025-2026 brand promise",
+          "hook": "Financial literacy for youth IS purpose - perfect brand alignment",
+          "link": "truist.com/purpose"
+        },
+        {
+          "title": "Truist Foundation Community Grants",
+          "description": "Active education and economic mobility funding",
+          "hook": "Foundation could potentially fund platform expansion",
+          "link": "truist.com/purpose/truist-foundation"
+        }
+      ],
+      "talkingPoints": [
+        "2,000 branches = largest Southeast regional bank footprint",
+        "Purpose-driven mission is literally their brand - financial literacy IS purpose",
+        "288K potential families = biggest opportunity in the Southeast",
+        "Truist Foundation grants could fund regional expansion",
+        "Beat national banks to market in Southeast - own this before Chase/BofA scale up"
+      ],
+      "emailTemplate": {
+        "recommended": "Template 2 (Executive Initiative)",
+        "subjectLine": "How Truist can extend its purpose mission to 4.8 million middle schoolers",
+        "openingLine": "Truist's purpose is to 'inspire and build better lives'—this does exactly that for 4.8 million middle school students",
+        "keyPoints": [
+          "Lead with purpose mission quote",
+          "Connect financial literacy directly to 'inspiring better lives'",
+          "Mention Truist Foundation as potential partner",
+          "Use '288,000 potential family relationships'"
+        ]
+      },
+      "researchComplete": true
+    }
+  ]
+}

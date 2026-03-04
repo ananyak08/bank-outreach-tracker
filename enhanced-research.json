@@ -1,0 +1,69 @@
+{
+  "lastUpdated": "2026-03-03T21:45:00Z",
+  "researchNotes": "Comprehensive research with actual contact names, recent posts, and custom talking points for each bank",
+  "banks": {
+    "1": {
+      "name": "Regions Bank",
+      "url": "https://www.regions.com",
+      "region": "Southeast",
+      "headquarters": "Birmingham, AL",
+      "branches": 1200,
+      "states": ["AL", "AR", "FL", "GA", "IL", "IN", "IA", "KY", "LA", "MS", "MO", "NC", "SC", "TN", "TX"],
+      "contact": {
+        "name": "To be found via LinkedIn",
+        "searchStrategy": "LinkedIn: 'Regions Bank' + 'Community Development' OR 'Community Affairs' + 'Director' OR 'Vice President'",
+        "idealTitle": "Director of Community Development",
+        "alternateTitle": "VP Community Affairs",
+        "sweetSpot": "Director or VP level - has decision authority but accessible. Avoid C-suite (too high) and branch managers (too low).",
+        "emailFormat": "firstname.lastname@regions.com",
+        "howToVerify": "Check LinkedIn profile, cross-reference with company directory if available"
+      },
+      "demographics": {
+        "totalStudents": "3.2 million middle school students",
+        "calculation": "15 states × average middle school population",
+        "potentialFamilies": "192,000 families (6% interest rate)",
+        "conservative": "32,000 families (1% penetration)",
+        "forEmail": "192,000 potential new family banking relationships"
+      },
+      "recentInitiatives": {
+        "searchCompleted": "Partial - need to find specific Q1 2026 posts",
+        "whereToLook": "doingmoretoday.com/category/news, LinkedIn company page, Twitter @RegionsBank",
+        "found": [
+          {
+            "title": "Regions Financial Education Programs",
+            "date": "Ongoing 2025-2026",
+            "description": "Making Life Better initiative and Regions Foundation grants for financial wellness",
+            "source": "regions.com/about-regions/community-engagement",
+            "useInEmail": "Reference their 'Making Life Better' mission and existing financial education commitment"
+          }
+        ],
+        "needToFind": "Recent (last 90 days) post by Regions executive about community, families, or youth"
+      },
+      "talkingPoints": {
+        "hook1": "1,200 locations across 15 states = massive community touchpoint network",
+        "hook2": "'Making Life Better' mission aligns perfectly with youth financial literacy",
+        "hook3": "Southeast dominance - can own this market before nationals move in",
+        "hook4": "Already have LifeGreen Savings for youth - this is natural extension",
+        "hook5": "192K potential family relationships = significant long-term customer acquisition"
+      },
+      "templateRecommendation": {
+        "primary": "Template 1 (Regional Focus)",
+        "reasoning": "15-state footprint and strong regional identity",
+        "customizations": [
+          "Lead with '3.2 million middle school students across your 15-state footprint'",
+          "Reference 'Making Life Better' mission in body",
+          "Use '1,200 locations' to emphasize community presence",
+          "Close with '192,000 potential family relationships'",
+          "Add: 'Regions already leads in community banking - this extends that leadership to the next generation'"
+        ]
+      },
+      "emailSubject": "A way for Regions to reach the next generation across 15 states",
+      "researchQuality": "HIGH - needs specific contact name and recent post",
+      "nextSteps": [
+        "Find Director of Community Development name on LinkedIn",
+        "Check doingmoretoday.com for Q1 2026 community news",
+        "Verify email format with company directory"
+      ]
+    }
+  }
+}

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Outreach Tracker</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+        }
+
+        .header h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            opacity: 0.9;
+            font-size: 16px;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .stat-card h3 {
+            font-size: 14px;
+            color: #6c757d;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .stat-card .number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #667eea;
+        }
+
+        .filters {
+            padding: 20px 30px;
+            background: white;
+            border-bottom: 2px solid #e9ecef;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .filters input, .filters select {
+            padding: 10px 15px;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .filters input:focus, .filters select:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .filters input[type="search"] {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .bank-list {
+            padding: 30px;
+        }
+
+        .bank-card {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .bank-card:hover {
+            border-color: #667eea;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.2);
+        }
+
+        .bank-card.expanded {
+            border-color: #667eea;
+        }
+
+        .bank-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 20px;
+        }
+
+        .bank-info h2 {
+            font-size: 20px;
+            color: #212529;
+            margin-bottom: 8px;
+        }
+
+        .bank-info a {
+            color: #667eea;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .bank-info a:hover {
+            text-decoration: underline;
+        }
+
+        .bank-status {
+            display: flex;
+            gap: 10px;
+            flex-shrink: 0;
+        }
+
+        .status-badge {
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .status-badge.not-contacted {
+            background: #e9ecef;
+            color: #6c757d;
+        }
+
+        .status-badge.sequence-1 {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        .status-badge.sequence-2 {
+            background: #f3e5f5;
+            color: #7b1fa2;
+        }
+
+        .status-badge.sequence-3 {
+            background: #fff3e0;
+            color: #e65100;
+        }
+
+        .status-badge.sequence-4 {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+
+        .bank-details {
+            display: none;
+            margin-top: 25px;
+            padding-top: 25px;
+            border-top: 2px solid #e9ecef;
+        }
+
+        .bank-details.show {
+            display: block;
+        }
+
+        .detail-section {
+            margin-bottom: 20px;
+        }
+
+        .detail-section h4 {
+            font-size: 14px;
+            color: #6c757d;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .detail-section p {
+            color: #495057;
+            line-height: 1.6;
+        }
+
+        .contact-info {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .contact-info strong {
+            display: block;
+            margin-bottom: 5px;
+            color: #212529;
+        }
+
+        .sequence-tracker {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .sequence-box {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 15px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+
+        .sequence-box.completed {
+            background: #e8f5e9;
+            border-color: #2e7d32;
+        }
+
+        .sequence-box label {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .sequence-box input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            margin: 0 auto;
+            cursor: pointer;
+        }
+
+        .sequence-box .sequence-title {
+            font-weight: 600;
+            color: #212529;
+            font-size: 14px;
+        }
+
+        .sequence-box .sequence-date {
+            font-size: 12px;
+            color: #6c757d;
+        }
+
+        .time-since {
+            margin-top: 5px;
+            font-size: 11px;
+            color: #667eea;
+            font-weight: 600;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: #667eea;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background: #5568d3;
+        }
+
+        .btn-secondary {
+            background: #e9ecef;
+            color: #495057;
+        }
+
+        .btn-secondary:hover {
+            background: #dee2e6;
+        }
+
+        .export-section {
+            padding: 20px 30px;
+            background: #f8f9fa;
+            border-top: 2px solid #e9ecef;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: #6c757d;
+        }
+
+        .no-results h3 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏦 Bank Outreach Tracker</h1>
+            <p>Track your financial literacy outreach campaign across 100 banks</p>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <h3>Total Banks</h3>
+                <div class="number" id="total-banks">100</div>
+            </div>
+            <div class="stat-card">
+                <h3>Not Contacted</h3>
+                <div class="number" id="not-contacted">100</div>
+            </div>
+            <div class="stat-card">
+                <h3>In Progress</h3>
+                <div class="number" id="in-progress">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>All Sequences Done</h3>
+                <div class="number" id="completed">0</div>
+            </div>
+        </div>
+
+        <div class="filters">
+            <input type="search" id="search" placeholder="Search banks by name or region...">
+            <select id="status-filter">
+                <option value="all">All Status</option>
+                <option value="not-contacted">Not Contacted</option>
+                <option value="sequence-1">Sequence 1</option>
+                <option value="sequence-2">Sequence 2</option>
+                <option value="sequence-3">Sequence 3</option>
+                <option value="sequence-4">Sequence 4</option>
+                <option value="completed">All Sequences Done</option>
+            </select>
+            <select id="region-filter">
+                <option value="all">All Regions</option>
+            </select>
+        </div>
+
+        <div class="bank-list" id="bank-list">
+            <!-- Banks will be dynamically inserted here -->
+        </div>
+
+        <div class="export-section">
+            <div>
+                <button class="btn btn-secondary" onclick="exportData()">📥 Export Data (JSON)</button>
+                <button class="btn btn-secondary" onclick="importData()">📤 Import Data</button>
+            </div>
+            <div>
+                <button class="btn btn-primary" onclick="saveBackup()">💾 Save Backup</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
