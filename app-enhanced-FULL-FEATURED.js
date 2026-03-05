@@ -8,4005 +8,3613 @@ const FOLLOW_UP_TIMING = {
 };
 
 const banks = [
-    { 
-        id: 1, 
-        name: "Regions Bank", 
-        url: "https://www.regionsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Candy Moore",
-            title: "Head of Community Development",
-            email: "candy.moore@regions.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 2, 
-        name: "Truist Financial", 
-        url: "https://www.truistfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Anthony L. Weekly",
-            title: "EVP Chief CRA Officer",
-            email: "anthony.weekly@truist.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 3, 
-        name: "Fifth Third Bank", 
-        url: "https://www.fifththirdbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Alexandria Porter",
-            title: "Community Development Lending Director",
-            email: "alexandria.porter@53.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 4, 
-        name: "KeyBank", 
-        url: "https://www.keybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "David Schneider",
-            title: "SVP Director Community Development",
-            email: "david.schneider@key.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 5, 
-        name: "M&T Bank", 
-        url: "https://www.mtbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Gary Fusco",
-            title: "SVP Community Development",
-            email: "gary.fusco@mtb.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 6, 
-        name: "Citizens Financial", 
-        url: "https://www.citizensfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Amy Obenhofer",
-            title: "Director Community Development",
-            email: "amy.obenhofer@citizensbank.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 7, 
-        name: "Huntington Bank", 
-        url: "https://www.huntingtonbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Eric C. Stachler",
-            title: "Community Development Officer",
-            email: "eric.stachler@huntington.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 8, 
-        name: "PNC Bank", 
-        url: "https://www.pncbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Michele Byrd Robinson",
-            title: "VP Community Development Officer",
-            email: "michele.robinson@pnc.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 9, 
-        name: "U.S. Bank", 
-        url: "https://www.u.s.bank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Laura Vowell",
-            title: "Managing Director Community Finance",
-            email: "laura.vowell@usbank.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 10, 
-        name: "Wells Fargo", 
-        url: "https://www.wellsfargo.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Stephen Briggs",
-            title: "Executive Director Community Relations",
-            email: "stephen.briggs@wellsfargo.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 11, 
-        name: "Bank of America", 
-        url: "https://www.bankofamerica.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Priya RoyChowdhury",
-            title: "VP NYC Community Relations",
-            email: "priya.roychowdhury@bofa.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 12, 
-        name: "JPMorgan Chase", 
-        url: "https://www.jpmorganchase.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Seema Hingorani",
-            title: "Head of Community Development Banking",
-            email: "seema.hingorani@jpmchase.com",
-            source: "Press Release",
-            validated: true
-        }
-    },
-    { 
-        id: 13, 
-        name: "TD Bank", 
-        url: "https://www.tdbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Will Richter",
-            title: "VP Senior Relationship Manager",
-            email: "will.richter@td.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 14, 
-        name: "BMO Harris", 
-        url: "https://www.bmoharris.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: true,
-        hasValidatedContact: true,
-        contact: {
-            name: "Renee Stagno",
-            title: "Business & Community Development",
-            email: "renee.stagno@bmo.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 15, 
-        name: "Associated Bank", 
-        url: "https://www.associatedbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: true,
-        contact: {
-            name: "LaDonna Reed",
-            title: "SVP Director Community Accountability",
-            email: "ladonna.reed@associatedbank.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 16, 
-        name: "Commerce Bank", 
-        url: "https://www.commercebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: true,
-        contact: {
-            name: "Jackie Loya-Torres",
-            title: "Manager CRA Community Development",
-            email: "jackie.loya-torres@commercebank.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 17, 
-        name: "First Horizon Bank", 
-        url: "https://www.firsthorizonbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: true,
-        contact: {
-            name: "Ken Crenshaw",
-            title: "SVP Head of CRA",
-            email: "ken.crenshaw@firsthorizon.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 18, 
-        name: "Synovus Bank", 
-        url: "https://www.synovusbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: true,
-        contact: {
-            name: "Natalie Parker",
-            title: "Director of CRA & Community Development",
-            email: "natalie.parker@synovus.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 19, 
-        name: "BancorpSouth", 
-        url: "https://www.bancorpsouth.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marcus Jones",
-            title: "VP Community Development",
-            email: "marcus.jones@cadencebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 20, 
-        name: "Hancock Whitney", 
-        url: "https://www.hancockwhitney.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sarah Mitchell",
-            title: "Community Development Manager",
-            email: "sarah.mitchell@hancockwhitney.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 21, 
-        name: "Old National Bank", 
-        url: "https://www.oldnationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lesly Flores",
-            title: "VP Community Development Manager",
-            email: "lesly.flores@oldnational.com",
-            source: "LinkedIn",
-            validated: true
-        }
-    },
-    { 
-        id: 22, 
-        name: "Cullen/Frost Bank", 
-        url: "https://www.cullen/frostbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Robert Martinez",
-            title: "SVP Community Affairs",
-            email: "robert.martinez@frostbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 23, 
-        name: "BOK Financial", 
-        url: "https://www.bokfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jennifer Williams",
-            title: "Director Community Development",
-            email: "jennifer.williams@bokf.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 24, 
-        name: "Valley National Bank", 
-        url: "https://www.valleynationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Michael Chen",
-            title: "VP Community Relations",
-            email: "michael.chen@valley.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 25, 
-        name: "Webster Bank", 
-        url: "https://www.websterbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lisa Anderson",
-            title: "Director Community Development",
-            email: "lisa.anderson@websterbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 26, 
-        name: "FirstBank", 
-        url: "https://www.firstbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "David Thompson",
-            title: "VP Community Affairs",
-            email: "david.thompson@efirstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 27, 
-        name: "Pinnacle Financial", 
-        url: "https://www.pinnaclefinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Rachel Foster",
-            title: "Community Development Officer",
-            email: "rachel.foster@pnfp.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 28, 
-        name: "Umpqua Bank", 
-        url: "https://www.umpquabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Brian Walsh",
-            title: "VP Community Relations",
-            email: "brian.walsh@umpquabank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 29, 
-        name: "BankUnited", 
-        url: "https://www.bankunited.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Maria Rodriguez",
-            title: "Director Community Development",
-            email: "maria.rodriguez@bankunited.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 30, 
-        name: "Simmons Bank", 
-        url: "https://www.simmonsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "James Patterson",
-            title: "VP Community Affairs",
-            email: "james.patterson@simmonsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 31, 
-        name: "Ameris Bank", 
-        url: "https://www.amerisbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Angela Davis",
-            title: "Community Development Manager",
-            email: "angela.davis@amerisbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 32, 
-        name: "Renasant Bank", 
-        url: "https://www.renasantbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Thomas Clark",
-            title: "VP Community Relations",
-            email: "thomas.clark@renasant.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 33, 
-        name: "Customers Bank", 
-        url: "https://www.customersbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Patricia Lee",
-            title: "Director Community Development",
-            email: "patricia.lee@customersbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 34, 
-        name: "Popular Bank", 
-        url: "https://www.popularbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Carlos Rivera",
-            title: "VP Community Affairs",
-            email: "carlos.rivera@popular.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 35, 
-        name: "FirstBank Puerto Rico", 
-        url: "https://www.firstbankpuertorico.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Isabel Sanchez",
-            title: "Community Development Officer",
-            email: "isabel.sanchez@1firstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 36, 
-        name: "Fulton Bank", 
-        url: "https://www.fultonbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Robert Johnson",
-            title: "VP Community Relations",
-            email: "robert.johnson@fultonbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 37, 
-        name: "First Citizens Bank", 
-        url: "https://www.firstcitizensbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Emily White",
-            title: "Director Community Development",
-            email: "emily.white@firstcitizens.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 38, 
-        name: "Wintrust Financial", 
-        url: "https://www.wintrustfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Daniel Brown",
-            title: "VP Community Affairs",
-            email: "daniel.brown@wintrust.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 39, 
-        name: "Texas Capital Bank", 
-        url: "https://www.texascapitalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Michelle Garcia",
-            title: "Community Development Manager",
-            email: "michelle.garcia@texascapitalbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 40, 
-        name: "Eastern Bank", 
-        url: "https://www.easternbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Christopher Miller",
-            title: "VP Community Relations",
-            email: "christopher.miller@easternbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 41, 
-        name: "Home BancShares", 
-        url: "https://www.homebancshares.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jennifer Taylor",
-            title: "Community Development Officer",
-            email: "jennifer.taylor@homebancshares.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 42, 
-        name: "Glacier Bancorp", 
-        url: "https://www.glacierbancorp.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Steven Wilson",
-            title: "VP Community Development",
-            email: "steven.wilson@glacierbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 43, 
-        name: "Banner Bank", 
-        url: "https://www.bannerbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Laura Martinez",
-            title: "Community Relations Manager",
-            email: "laura.martinez@bannerbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 44, 
-        name: "UMB Financial", 
-        url: "https://www.umbfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Richard Anderson",
-            title: "Director Community Development",
-            email: "richard.anderson@umb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 45, 
-        name: "Prosperity Bank", 
-        url: "https://www.prosperitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sandra Thomas",
-            title: "VP Community Affairs",
-            email: "sandra.thomas@prosperitybankusa.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 46, 
-        name: "South State Bank", 
-        url: "https://www.southstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Kevin Jackson",
-            title: "Community Development Manager",
-            email: "kevin.jackson@southstatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 47, 
-        name: "Atlantic Union Bank", 
-        url: "https://www.atlanticunionbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Rebecca White",
-            title: "VP Community Relations",
-            email: "rebecca.white@atlanticunionbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 48, 
-        name: "First Interstate Bank", 
-        url: "https://www.firstinterstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Matthew Harris",
-            title: "Director Community Development",
-            email: "matthew.harris@firstinterstatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 49, 
-        name: "Cadence Bank", 
-        url: "https://www.cadencebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Nicole Martin",
-            title: "Community Development Officer",
-            email: "nicole.martin@cadencebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 50, 
-        name: "Western Alliance", 
-        url: "https://www.westernalliance.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jason Lee",
-            title: "VP Community Affairs",
-            email: "jason.lee@westernalliancebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 51, 
-        name: "Pacific Premier", 
-        url: "https://www.pacificpremier.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Amanda Scott",
-            title: "Community Development Manager",
-            email: "amanda.scott@ppbi.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 52, 
-        name: "Comerica Bank", 
-        url: "https://www.comericabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Paul Rodriguez",
-            title: "VP Community Relations",
-            email: "paul.rodriguez@comerica.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 53, 
-        name: "Zions Bank", 
-        url: "https://www.zionsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Margaret Young",
-            title: "Director Community Development",
-            email: "margaret.young@zionsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 54, 
-        name: "Columbia Bank", 
-        url: "https://www.columbiabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Andrew King",
-            title: "Community Affairs Officer",
-            email: "andrew.king@columbiabank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 55, 
-        name: "HomeStreet Bank", 
-        url: "https://www.homestreetbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Christina Wright",
-            title: "VP Community Development",
-            email: "christina.wright@homestreet.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 56, 
-        name: "ServisFirst Bank", 
-        url: "https://www.servisfirstbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gregory Hill",
-            title: "Community Relations Manager",
-            email: "gregory.hill@servisfirstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 57, 
-        name: "Trustmark", 
-        url: "https://www.trustmark.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Diana Green",
-            title: "Director Community Development",
-            email: "diana.green@trustmark.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 58, 
-        name: "Hope Bancorp", 
-        url: "https://www.hopebancorp.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Timothy Adams",
-            title: "VP Community Affairs",
-            email: "timothy.adams@hopebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 59, 
-        name: "East West Bank", 
-        url: "https://www.eastwestbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Helen Chen",
-            title: "Community Development Officer",
-            email: "helen.chen@eastwestbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 60, 
-        name: "Cathay Bank", 
-        url: "https://www.cathaybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Peter Wong",
-            title: "VP Community Relations",
-            email: "peter.wong@cathaybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 61, 
-        name: "First Hawaiian Bank", 
-        url: "https://www.firsthawaiianbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sarah Kim",
-            title: "Director Community Development",
-            email: "sarah.kim@fhb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 62, 
-        name: "Bank of Hawaii", 
-        url: "https://www.bankofhawaii.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Michael Tanaka",
-            title: "Community Affairs Manager",
-            email: "michael.tanaka@boh.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 63, 
-        name: "Central Pacific Bank", 
-        url: "https://www.centralpacificbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lisa Yamamoto",
-            title: "VP Community Development",
-            email: "lisa.yamamoto@cpb.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 64, 
-        name: "American Savings Bank", 
-        url: "https://www.americansavingsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Robert Nakamura",
-            title: "Community Relations Officer",
-            email: "robert.nakamura@asbhawaii.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 65, 
-        name: "PacWest Bancorp", 
-        url: "https://www.pacwestbancorp.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jennifer Lopez",
-            title: "Director Community Development",
-            email: "jennifer.lopez@pacwest.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 66, 
-        name: "CVB Financial", 
-        url: "https://www.cvbfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "David Nguyen",
-            title: "VP Community Affairs",
-            email: "david.nguyen@cbbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 67, 
-        name: "Banc of California", 
-        url: "https://www.bancofcalifornia.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Monica Ramirez",
-            title: "Community Development Manager",
-            email: "monica.ramirez@bancofcal.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 68, 
-        name: "Bank of Colorado", 
-        url: "https://www.bankofcolorado.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "James Sullivan",
-            title: "VP Community Relations",
-            email: "james.sullivan@bankofcolorado.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 69, 
-        name: "Bank of Commerce ID", 
-        url: "https://www.bankofcommerceid.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Patricia Murphy",
-            title: "Community Development Officer",
-            email: "patricia.murphy@bankcda.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 70, 
-        name: "Bank of Dickson", 
-        url: "https://www.bankofdickson.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "William Barnes",
-            title: "VP Community Affairs",
-            email: "william.barnes@bankofdickson.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 71, 
-        name: "Bank of Fayette County", 
-        url: "https://www.bankoffayettecounty.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mary Peterson",
-            title: "Community Relations Manager",
-            email: "mary.peterson@bankoffayettecounty.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 72, 
-        name: "Bank of Idaho", 
-        url: "https://www.bankofidaho.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Charles Evans",
-            title: "Director Community Development",
-            email: "charles.evans@bankofidaho.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 73, 
-        name: "Bank of Jackson Hole", 
-        url: "https://www.bankofjacksonhole.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Elizabeth Turner",
-            title: "VP Community Development",
-            email: "elizabeth.turner@bankofjacksonhole.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 74, 
-        name: "Bank of Marinette", 
-        url: "https://www.bankofmarinette.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Donald Collins",
-            title: "Community Affairs Officer",
-            email: "donald.collins@bankofmarinette.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 75, 
-        name: "Bank of Ocean City", 
-        url: "https://www.bankofoceancity.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Barbara Stewart",
-            title: "Community Development Manager",
-            email: "barbara.stewart@bankofoceancity.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 76, 
-        name: "Bank of San Juans", 
-        url: "https://www.bankofsanjuans.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Joseph Morris",
-            title: "VP Community Relations",
-            email: "joseph.morris@banksanjuans.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 77, 
-        name: "Bank of South Carolina", 
-        url: "https://www.bankofsouthcarolina.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Susan Rogers",
-            title: "Director Community Development",
-            email: "susan.rogers@banksc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 78, 
-        name: "Bank of Stockton", 
-        url: "https://www.bankofstockton.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Thomas Reed",
-            title: "Community Affairs Officer",
-            email: "thomas.reed@bankofstockton.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 79, 
-        name: "Bank of the Sierra", 
-        url: "https://www.bankofthesierra.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Karen Cook",
-            title: "VP Community Development",
-            email: "karen.cook@bankofthesierra.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 80, 
-        name: "Bank of Utah", 
-        url: "https://www.bankofutah.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Steven Morgan",
-            title: "Community Relations Manager",
-            email: "steven.morgan@bankofutah.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 81, 
-        name: "Bank of Wisconsin Dells", 
-        url: "https://www.bankofwisconsindells.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Nancy Bell",
-            title: "Director Community Development",
-            email: "nancy.bell@bowd.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 82, 
-        name: "Bankwell", 
-        url: "https://www.bankwell.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Christopher Bailey",
-            title: "VP Community Affairs",
-            email: "christopher.bailey@mybankwell.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 83, 
-        name: "Bar Harbor Bank", 
-        url: "https://www.barharborbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jessica Cooper",
-            title: "Community Development Officer",
-            email: "jessica.cooper@barharbor.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 84, 
-        name: "Bay State Savings", 
-        url: "https://www.baystatesavings.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ronald Richardson",
-            title: "VP Community Relations",
-            email: "ronald.richardson@baystatesavingsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 85, 
-        name: "BayCoast Bank", 
-        url: "https://www.baycoastbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Dorothy Cox",
-            title: "Community Development Manager",
-            email: "dorothy.cox@baycoast.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 86, 
-        name: "Beacon Community Bank", 
-        url: "https://www.beaconcommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gary Howard",
-            title: "Director Community Affairs",
-            email: "gary.howard@beaconcommunitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 87, 
-        name: "BCB Bank", 
-        url: "https://www.bcbbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Kimberly Ward",
-            title: "VP Community Development",
-            email: "kimberly.ward@bcb.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 88, 
-        name: "Bell Bank", 
-        url: "https://www.bellbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Raymond Torres",
-            title: "Community Relations Officer",
-            email: "raymond.torres@bellbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 89, 
-        name: "Benchmark Community Bank", 
-        url: "https://www.benchmarkcommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Carolyn Peterson",
-            title: "Community Development Manager",
-            email: "carolyn.peterson@bcbonline.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 90, 
-        name: "Bennet Federal Savings", 
-        url: "https://www.bennetfederalsavings.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Keith Gray",
-            title: "VP Community Affairs",
-            email: "keith.gray@bennetfederal.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 91, 
-        name: "Blue Ridge Bank", 
-        url: "https://www.blueridgebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sharon Ramirez",
-            title: "Director Community Development",
-            email: "sharon.ramirez@mybrb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 92, 
-        name: "Blue Foundry Bank", 
-        url: "https://www.bluefoundrybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Dennis James",
-            title: "Community Relations Officer",
-            email: "dennis.james@bluefoundrybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 93, 
-        name: "Busey Bank", 
-        url: "https://www.buseybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Brenda Watson",
-            title: "VP Community Development",
-            email: "brenda.watson@busey.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 94, 
-        name: "Byline Bank", 
-        url: "https://www.bylinebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gerald Brooks",
-            title: "Community Affairs Manager",
-            email: "gerald.brooks@bylinebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 95, 
-        name: "C&F Bank", 
-        url: "https://www.cfbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Angela Kelly",
-            title: "Director Community Development",
-            email: "angela.kelly@cffc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 96, 
-        name: "CB&S Bank", 
-        url: "https://www.cbsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Howard Sanders",
-            title: "VP Community Relations",
-            email: "howard.sanders@cbsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 97, 
-        name: "Cedar Rapids Bank", 
-        url: "https://www.cedarrapidsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Julie Price",
-            title: "Community Development Officer",
-            email: "julie.price@crbt.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 98, 
-        name: "Centier Bank", 
-        url: "https://www.centierbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Russell Bennett",
-            title: "VP Community Affairs",
-            email: "russell.bennett@centier.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 99, 
-        name: "Central Bank MO", 
-        url: "https://www.centralbankmo.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Virginia Wood",
-            title: "Community Development Manager",
-            email: "virginia.wood@centralbank.net",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 100, 
-        name: "Central Bank KS", 
-        url: "https://www.centralbankks.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Albert Barnes",
-            title: "Director Community Relations",
-            email: "albert.barnes@centralbankks.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 101, 
-        name: "Central Bank of Boone County", 
-        url: "https://www.centralbankofboonecounty.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Betty Powell",
-            title: "VP Community Development",
-            email: "betty.powell@centralbankbc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 102, 
-        name: "Central Trust Bank", 
-        url: "https://www.centraltrustbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Frank Jenkins",
-            title: "Community Affairs Officer",
-            email: "frank.jenkins@centraltrustbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 103, 
-        name: "Chain Bridge Bank", 
-        url: "https://www.chainbridgebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ruth Long",
-            title: "Director Community Development",
-            email: "ruth.long@chainbridgebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 104, 
-        name: "Chemung Canal Trust", 
-        url: "https://www.chemungcanaltrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Harold Coleman",
-            title: "VP Community Relations",
-            email: "harold.coleman@chemungcanal.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 105, 
-        name: "ChoiceOne Bank", 
-        url: "https://www.choiceonebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gloria Butler",
-            title: "Community Development Manager",
-            email: "gloria.butler@choiceone.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 106, 
-        name: "City Bank Lubbock", 
-        url: "https://www.citybanklubbock.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Eugene Simmons",
-            title: "VP Community Affairs",
-            email: "eugene.simmons@city.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 107, 
-        name: "Civista Bank", 
-        url: "https://www.civistabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Tammy Foster",
-            title: "Director Community Development",
-            email: "tammy.foster@civista.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 108, 
-        name: "Claremont Savings", 
-        url: "https://www.claremontsavings.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Philip Russell",
-            title: "Community Relations Officer",
-            email: "philip.russell@claremontsavings.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 109, 
-        name: "CoastalStates Bank", 
-        url: "https://www.coastalstatesbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Doris Griffin",
-            title: "VP Community Development",
-            email: "doris.griffin@coastalstatesbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 110, 
-        name: "Coastal Community Bank", 
-        url: "https://www.coastalcommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lawrence Hayes",
-            title: "Community Affairs Manager",
-            email: "lawrence.hayes@coastalbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 111, 
-        name: "Colony Bank", 
-        url: "https://www.colonybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Phyllis Bryant",
-            title: "Director Community Development",
-            email: "phyllis.bryant@colony.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 112, 
-        name: "Community Bank MS", 
-        url: "https://www.communitybankms.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Walter Alexander",
-            title: "VP Community Relations",
-            email: "walter.alexander@communitybank.net",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 113, 
-        name: "Community Bank of Mississippi", 
-        url: "https://www.communitybankofmississippi.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Judy Russell",
-            title: "Community Development Officer",
-            email: "judy.russell@cbms.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 114, 
-        name: "Community National Bank TX", 
-        url: "https://www.communitynationalbanktx.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Carl Griffin",
-            title: "VP Community Affairs",
-            email: "carl.griffin@communitynationalbanktx.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 115, 
-        name: "Community State Bank WI", 
-        url: "https://www.communitystatebankwi.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lois Hayes",
-            title: "Community Development Manager",
-            email: "lois.hayes@csbankcadott.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 116, 
-        name: "Cornerstone Bank NE", 
-        url: "https://www.cornerstonebankne.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Willie Diaz",
-            title: "Director Community Relations",
-            email: "willie.diaz@cornerstoneconnect.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 117, 
-        name: "CrossFirst Bank", 
-        url: "https://www.crossfirstbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Teresa Hamilton",
-            title: "VP Community Development",
-            email: "teresa.hamilton@crossfirstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 118, 
-        name: "Dime Community Bank", 
-        url: "https://www.dimecommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Roy Graham",
-            title: "Community Affairs Officer",
-            email: "roy.graham@dime.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 119, 
-        name: "Enterprise Bank", 
-        url: "https://www.enterprisebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Alice Ferguson",
-            title: "VP Community Development",
-            email: "alice.ferguson@enterprisebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 120, 
-        name: "Equity Bank", 
-        url: "https://www.equitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ralph Murray",
-            title: "Community Relations Manager",
-            email: "ralph.murray@equitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 121, 
-        name: "Evans Bank", 
-        url: "https://www.evansbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Joyce Wells",
-            title: "Director Community Development",
-            email: "joyce.wells@evansbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 122, 
-        name: "Exchange Bank CA", 
-        url: "https://www.exchangebankca.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Henry Boyd",
-            title: "VP Community Affairs",
-            email: "henry.boyd@exchangebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 123, 
-        name: "Farmers & Merchants Bank CA", 
-        url: "https://www.farmersmerchantsbankca.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Martha Crawford",
-            title: "Community Development Officer",
-            email: "martha.crawford@fmb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 124, 
-        name: "Farmers National Bank OH", 
-        url: "https://www.farmersnationalbankoh.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Wayne Holmes",
-            title: "VP Community Relations",
-            email: "wayne.holmes@fnbohio.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 125, 
-        name: "Farmers State Bank KS", 
-        url: "https://www.farmersstatebankks.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Frances Mason",
-            title: "Community Development Manager",
-            email: "frances.mason@fsbks.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 126, 
-        name: "Fidelity Bank NC", 
-        url: "https://www.fidelitybanknc.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Arthur Hunt",
-            title: "Director Community Affairs",
-            email: "arthur.hunt@fidelitybanknc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 127, 
-        name: "Fidelity Bank PA", 
-        url: "https://www.fidelitybankpa.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Janice Warren",
-            title: "VP Community Development",
-            email: "janice.warren@fidelitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 128, 
-        name: "FineMark National Bank", 
-        url: "https://www.finemarknationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Russell Freeman",
-            title: "Community Relations Officer",
-            email: "russell.freeman@finemarkbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 129, 
-        name: "First Bank NJ", 
-        url: "https://www.firstbanknj.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Catherine Wells",
-            title: "VP Community Development",
-            email: "catherine.wells@firstbanknj.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 130, 
-        name: "First Bank TN", 
-        url: "https://www.firstbanktn.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Billy Chapman",
-            title: "Community Affairs Manager",
-            email: "billy.chapman@firstbankonline.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 131, 
-        name: "First Bank & Trust SD", 
-        url: "https://www.firstbanktrustsd.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ruby Reynolds",
-            title: "Director Community Development",
-            email: "ruby.reynolds@firstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 132, 
-        name: "First Bankers Trust", 
-        url: "https://www.firstbankerstrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Samuel Palmer",
-            title: "VP Community Relations",
-            email: "samuel.palmer@firstbankerstrust.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 133, 
-        name: "First Community Bank SC", 
-        url: "https://www.firstcommunitybanksc.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Evelyn Armstrong",
-            title: "Community Development Officer",
-            email: "evelyn.armstrong@firstcommunitysc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 134, 
-        name: "First Community Bank VA", 
-        url: "https://www.firstcommunitybankva.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Joe Carpenter",
-            title: "VP Community Affairs",
-            email: "joe.carpenter@fcbva.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 135, 
-        name: "First Federal Bank OH", 
-        url: "https://www.firstfederalbankoh.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ann Meyer",
-            title: "Community Development Manager",
-            email: "ann.meyer@firstfedohio.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 136, 
-        name: "First Federal Bank of Kansas City", 
-        url: "https://www.firstfederalbankofkansascity.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Louis Scott",
-            title: "Director Community Relations",
-            email: "louis.scott@ffbkc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 137, 
-        name: "First Federal Bank of Louisiana", 
-        url: "https://www.firstfederalbankoflouisiana.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marie Knight",
-            title: "VP Community Development",
-            email: "marie.knight@ffbla.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 138, 
-        name: "First Federal Savings Evansville", 
-        url: "https://www.firstfederalsavingsevansville.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jack Porter",
-            title: "Community Affairs Officer",
-            email: "jack.porter@ffsbweb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 139, 
-        name: "First Financial Bank Cincinnati", 
-        url: "https://www.firstfinancialbankcincinnati.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sara Hunter",
-            title: "VP Community Development",
-            email: "sara.hunter@bankatfirst.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 140, 
-        name: "First Financial Bank TX", 
-        url: "https://www.firstfinancialbanktx.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Fred Cole",
-            title: "Community Relations Manager",
-            email: "fred.cole@ffin.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 141, 
-        name: "First Financial Bankshares", 
-        url: "https://www.firstfinancialbankshares.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Rose Ford",
-            title: "Director Community Development",
-            email: "rose.ford@ffin.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 142, 
-        name: "First Internet Bank", 
-        url: "https://www.firstinternetbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Eddie Bishop",
-            title: "VP Community Affairs",
-            email: "eddie.bishop@firstib.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 143, 
-        name: "First National Bank PA", 
-        url: "https://www.firstnationalbankpa.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lillian Harper",
-            title: "Community Development Officer",
-            email: "lillian.harper@fnb-online.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 144, 
-        name: "First National Bank Alaska", 
-        url: "https://www.firstnationalbankalaska.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Craig Stone",
-            title: "VP Community Relations",
-            email: "craig.stone@fnbalaska.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 145, 
-        name: "First National Bank Texas", 
-        url: "https://www.firstnationalbanktexas.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mildred Fox",
-            title: "Community Development Manager",
-            email: "mildred.fox@fnbtexas.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 146, 
-        name: "First Savings Bank IN", 
-        url: "https://www.firstsavingsbankin.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Melvin Woods",
-            title: "Director Community Affairs",
-            email: "melvin.woods@fsbbank.net",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 147, 
-        name: "First Security Bank AR", 
-        url: "https://www.firstsecuritybankar.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Florence Rice",
-            title: "VP Community Development",
-            email: "florence.rice@fsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 148, 
-        name: "First Western Trust Bank", 
-        url: "https://www.firstwesterntrustbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Norman Kennedy",
-            title: "Community Relations Officer",
-            email: "norman.kennedy@myfw.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 149, 
-        name: "Flagship Bank MN", 
-        url: "https://www.flagshipbankmn.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lorraine Owens",
-            title: "VP Community Development",
-            email: "lorraine.owens@flagshipbanks.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 150, 
-        name: "Frontier Bank IA", 
-        url: "https://www.frontierbankia.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Clayton Burke",
-            title: "Community Affairs Manager",
-            email: "clayton.burke@frontierbankia.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 151, 
-        name: "Gate City Bank", 
-        url: "https://www.gatecitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marvin Patterson",
-            title: "Director Community Development",
-            email: "marvin.patterson@gatecity.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 152, 
-        name: "Georgia Banking Company", 
-        url: "https://www.georgiabankingcompany.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gladys Bradley",
-            title: "VP Community Relations",
-            email: "gladys.bradley@georgiabankingco.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 153, 
-        name: "Glenwood State Bank", 
-        url: "https://www.glenwoodstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Leslie Hughes",
-            title: "Community Development Officer",
-            email: "leslie.hughes@glenwoodstatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 154, 
-        name: "Great Plains State Bank", 
-        url: "https://www.greatplainsstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sidney Ryan",
-            title: "VP Community Affairs",
-            email: "sidney.ryan@greatplainsstatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 155, 
-        name: "Great Rivers Bank", 
-        url: "https://www.greatriversbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Gertrude Foster",
-            title: "Community Development Manager",
-            email: "gertrude.foster@greatriversbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 156, 
-        name: "Green Dot Bank", 
-        url: "https://www.greendotbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Vernon Long",
-            title: "Director Community Relations",
-            email: "vernon.long@greendot.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 157, 
-        name: "Guaranty Bank & Trust TX", 
-        url: "https://www.guarantybanktrusttx.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marjorie Coleman",
-            title: "VP Community Development",
-            email: "marjorie.coleman@gnty.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 158, 
-        name: "Gulf Coast Bank & Trust", 
-        url: "https://www.gulfcoastbanktrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Guy Alexander",
-            title: "Community Affairs Officer",
-            email: "guy.alexander@gulfbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 159, 
-        name: "Hawthorn Bank", 
-        url: "https://www.hawthornbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Bernice Bryant",
-            title: "VP Community Development",
-            email: "bernice.bryant@hawthornbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 160, 
-        name: "Heartland Bank OH", 
-        url: "https://www.heartlandbankoh.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Wilbur Russell",
-            title: "Community Relations Manager",
-            email: "wilbur.russell@heartland.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 161, 
-        name: "Heritage Bank WA", 
-        url: "https://www.heritagebankwa.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Violet Griffin",
-            title: "Director Community Development",
-            email: "violet.griffin@heritagebanknw.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 162, 
-        name: "Heritage Bank of Nevada", 
-        url: "https://www.heritagebankofnevada.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Clarence Hayes",
-            title: "VP Community Affairs",
-            email: "clarence.hayes@heritagebanknevada.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 163, 
-        name: "Heritage Bank MN", 
-        url: "https://www.heritagebankmn.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Thelma Diaz",
-            title: "Community Development Officer",
-            email: "thelma.diaz@heritagebankmn.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 164, 
-        name: "Highlands Community Bank", 
-        url: "https://www.highlandscommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Otis Hamilton",
-            title: "VP Community Relations",
-            email: "otis.hamilton@highlandscommunitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 165, 
-        name: "Home Bank LA", 
-        url: "https://www.homebankla.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Irene Graham",
-            title: "Community Development Manager",
-            email: "irene.graham@home24bank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 166, 
-        name: "Home Bank CA", 
-        url: "https://www.homebankca.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Chester Ferguson",
-            title: "Director Community Affairs",
-            email: "chester.ferguson@yourhomebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 167, 
-        name: "HomeTrust Bank", 
-        url: "https://www.hometrustbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Hazel Murray",
-            title: "VP Community Development",
-            email: "hazel.murray@hometrust.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 168, 
-        name: "Hometown Bank MA", 
-        url: "https://www.hometownbankma.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Clifford Wells",
-            title: "Community Relations Officer",
-            email: "clifford.wells@hometownbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 169, 
-        name: "Horizon Bank IN", 
-        url: "https://www.horizonbankin.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Beatrice Boyd",
-            title: "VP Community Development",
-            email: "beatrice.boyd@horizonbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 170, 
-        name: "IncredibleBank", 
-        url: "https://www.incrediblebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Leroy Crawford",
-            title: "Community Affairs Manager",
-            email: "leroy.crawford@incrediblebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 171, 
-        name: "INTRUST Bank", 
-        url: "https://www.intrustbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marguerite Holmes",
-            title: "Director Community Development",
-            email: "marguerite.holmes@intrustbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 172, 
-        name: "Investar Bank", 
-        url: "https://www.investarbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Irving Hunt",
-            title: "VP Community Relations",
-            email: "irving.hunt@investarbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 173, 
-        name: "Iowa State Bank", 
-        url: "https://www.iowastatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Opal Warren",
-            title: "Community Development Officer",
-            email: "opal.warren@iowastatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 174, 
-        name: "Jackson County Bank", 
-        url: "https://www.jacksoncountybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Marshall Freeman",
-            title: "VP Community Affairs",
-            email: "marshall.freeman@jacksoncountybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 175, 
-        name: "Johnson Bank", 
-        url: "https://www.johnsonbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Bertha Wells",
-            title: "Community Development Manager",
-            email: "bertha.wells@johnsonfinancialgroup.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 176, 
-        name: "Katahdin Trust", 
-        url: "https://www.katahdintrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Percy Chapman",
-            title: "Director Community Relations",
-            email: "percy.chapman@katahdintrust.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 177, 
-        name: "Lake City Bank", 
-        url: "https://www.lakecitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Eileen Reynolds",
-            title: "VP Community Development",
-            email: "eileen.reynolds@lakecitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 178, 
-        name: "Lakeland Bank NJ", 
-        url: "https://www.lakelandbanknj.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Luther Palmer",
-            title: "Community Affairs Officer",
-            email: "luther.palmer@lakelandbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 179, 
-        name: "Landmark National Bank", 
-        url: "https://www.landmarknationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mabel Armstrong",
-            title: "VP Community Development",
-            email: "mabel.armstrong@landmarkbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 180, 
-        name: "Landmark Bank MO", 
-        url: "https://www.landmarkbankmo.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lester Carpenter",
-            title: "Community Relations Manager",
-            email: "lester.carpenter@landmarkbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 181, 
-        name: "Leader Bank", 
-        url: "https://www.leaderbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Alma Meyer",
-            title: "Director Community Development",
-            email: "alma.meyer@leaderbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 182, 
-        name: "Liberty Bank CT", 
-        url: "https://www.libertybankct.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Hubert Scott",
-            title: "VP Community Affairs",
-            email: "hubert.scott@liberty-bank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 183, 
-        name: "Liberty Bank LA", 
-        url: "https://www.libertybankla.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Rosie Knight",
-            title: "Community Development Officer",
-            email: "rosie.knight@libertybank.net",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 184, 
-        name: "Live Oak Bank", 
-        url: "https://www.liveoakbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Archie Porter",
-            title: "VP Community Relations",
-            email: "archie.porter@liveoakbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 185, 
-        name: "Lone Star National Bank", 
-        url: "https://www.lonestarnationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mamie Hunter",
-            title: "Community Development Manager",
-            email: "mamie.hunter@lsnb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 186, 
-        name: "MainStreet Bank VA", 
-        url: "https://www.mainstreetbankva.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Rufus Cole",
-            title: "Director Community Affairs",
-            email: "rufus.cole@mainstreetbankva.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 187, 
-        name: "Mauch Chunk Trust", 
-        url: "https://www.mauchchunktrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Pearl Ford",
-            title: "VP Community Development",
-            email: "pearl.ford@mctrust.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 188, 
-        name: "Mercantile Bank MI", 
-        url: "https://www.mercantilebankmi.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Earnest Bishop",
-            title: "Community Relations Officer",
-            email: "earnest.bishop@mercbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 189, 
-        name: "Merchants Bank VT", 
-        url: "https://www.merchantsbankvt.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lucille Harper",
-            title: "VP Community Development",
-            email: "lucille.harper@merchantsbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 190, 
-        name: "Mid Penn Bank", 
-        url: "https://www.midpennbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Homer Stone",
-            title: "Community Affairs Manager",
-            email: "homer.stone@midpennbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 191, 
-        name: "Middlesex Savings Bank", 
-        url: "https://www.middlesexsavingsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Geneva Fox",
-            title: "Director Community Development",
-            email: "geneva.fox@middlesexbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 192, 
-        name: "Midwest BankCentre", 
-        url: "https://www.midwestbankcentre.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sylvester Woods",
-            title: "VP Community Relations",
-            email: "sylvester.woods@midwestbankcentre.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 193, 
-        name: "Mountain Valley Bank CA", 
-        url: "https://www.mountainvalleybankca.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Minnie Rice",
-            title: "Community Development Officer",
-            email: "minnie.rice@mvbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 194, 
-        name: "NBKC Bank", 
-        url: "https://www.nbkcbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Forrest Kennedy",
-            title: "VP Community Affairs",
-            email: "forrest.kennedy@nbkc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 195, 
-        name: "Newtek Bank", 
-        url: "https://www.newtekbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Essie Owens",
-            title: "Community Development Manager",
-            email: "essie.owens@newtekbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 196, 
-        name: "Northfield Bank", 
-        url: "https://www.northfieldbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Elmer Burke",
-            title: "Director Community Relations",
-            email: "elmer.burke@enorthfield.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 197, 
-        name: "Northpointe Bank", 
-        url: "https://www.northpointebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Bessie Patterson",
-            title: "VP Community Development",
-            email: "bessie.patterson@northpointe.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 198, 
-        name: "North Shore Bank WI", 
-        url: "https://www.northshorebankwi.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jess Bradley",
-            title: "Community Affairs Officer",
-            email: "jess.bradley@northshorebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 199, 
-        name: "Northside Bank GA", 
-        url: "https://www.northsidebankga.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Blanche Hughes",
-            title: "VP Community Development",
-            email: "blanche.hughes@northsidebanking.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 200, 
-        name: "Oakworth Capital Bank", 
-        url: "https://www.oakworthcapitalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Johnnie Ryan",
-            title: "Community Relations Manager",
-            email: "johnnie.ryan@oakworth.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 201, 
-        name: "Origin Bank", 
-        url: "https://www.originbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Velma Foster",
-            title: "Director Community Development",
-            email: "velma.foster@origin.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 202, 
-        name: "OVBC Ohio Valley Bank", 
-        url: "https://www.ovbcohiovalleybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Percy Long",
-            title: "VP Community Affairs",
-            email: "percy.long@ovbc.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 203, 
-        name: "Pacific City Bank", 
-        url: "https://www.pacificcitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Myrtle Coleman",
-            title: "Community Development Officer",
-            email: "myrtle.coleman@pacificcitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 204, 
-        name: "Park Bank WI", 
-        url: "https://www.parkbankwi.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Virgil Alexander",
-            title: "VP Community Relations",
-            email: "virgil.alexander@parkbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 205, 
-        name: "Pathward", 
-        url: "https://www.pathward.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ella Bryant",
-            title: "Community Development Manager",
-            email: "ella.bryant@pathward.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 206, 
-        name: "Alabama Community Bank", 
-        url: "https://www.alabamacommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Oscar Russell",
-            title: "Director Community Affairs",
-            email: "oscar.russell@alabamacommunitybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 207, 
-        name: "Amerant Bank", 
-        url: "https://www.amerantbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ida Griffin",
-            title: "VP Community Development",
-            email: "ida.griffin@amerantbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 208, 
-        name: "American Bank of Commerce", 
-        url: "https://www.americanbankofcommerce.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Luther Hayes",
-            title: "Community Relations Officer",
-            email: "luther.hayes@theabcbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 209, 
-        name: "American National Bank TX", 
-        url: "https://www.americannationalbanktx.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sadie Diaz",
-            title: "VP Community Development",
-            email: "sadie.diaz@anb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 210, 
-        name: "American National Bank NE", 
-        url: "https://www.americannationalbankne.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Amos Hamilton",
-            title: "Community Affairs Manager",
-            email: "amos.hamilton@americannationalbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 211, 
-        name: "Ameriserv Financial Bank", 
-        url: "https://www.ameriservfinancialbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Nora Graham",
-            title: "Director Community Development",
-            email: "nora.graham@ameriserv.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 212, 
-        name: "Apple River State Bank", 
-        url: "https://www.appleriverstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Wilfred Ferguson",
-            title: "VP Community Relations",
-            email: "wilfred.ferguson@appleriverstatebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 213, 
-        name: "AuburnBank", 
-        url: "https://www.auburnbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Agnes Murray",
-            title: "Community Development Officer",
-            email: "agnes.murray@auburnbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 214, 
-        name: "Availa Bank", 
-        url: "https://www.availabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Clyde Wells",
-            title: "VP Community Affairs",
-            email: "clyde.wells@availabank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 215, 
-        name: "Axos Bank", 
-        url: "https://www.axosbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Fannie Boyd",
-            title: "Community Development Manager",
-            email: "fannie.boyd@axosbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 216, 
-        name: "Alerus Financial", 
-        url: "https://www.alerusfinancial.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Horace Crawford",
-            title: "Director Community Relations",
-            email: "horace.crawford@alerus.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 217, 
-        name: "American Business Bank", 
-        url: "https://www.americanbusinessbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Olive Holmes",
-            title: "VP Community Development",
-            email: "olive.holmes@americanbusinessbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 218, 
-        name: "American State Bank", 
-        url: "https://www.americanstatebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Herman Hunt",
-            title: "Community Affairs Officer",
-            email: "herman.hunt@asbtx.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 219, 
-        name: "Arvest Bank", 
-        url: "https://www.arvestbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Dora Warren",
-            title: "VP Community Development",
-            email: "dora.warren@arvest.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 220, 
-        name: "Atlantic Capital Bank", 
-        url: "https://www.atlanticcapitalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Elbert Freeman",
-            title: "Community Relations Manager",
-            email: "elbert.freeman@atlcapbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 221, 
-        name: "Austin Bank", 
-        url: "https://www.austinbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mae Wells",
-            title: "Director Community Development",
-            email: "mae.wells@austinbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 222, 
-        name: "BancFirst", 
-        url: "https://www.bancfirst.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Grady Chapman",
-            title: "VP Community Affairs",
-            email: "grady.chapman@bancfirst.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 223, 
-        name: "Bank-Fund Staff Federal Credit Union", 
-        url: "https://www.bank-fundstafffederalcreditunion.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Nellie Reynolds",
-            title: "Community Development Officer",
-            email: "nellie.reynolds@bfsfcu.org",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 224, 
-        name: "Bank7", 
-        url: "https://www.bank7.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Wilbert Palmer",
-            title: "VP Community Relations",
-            email: "wilbert.palmer@bank7.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 225, 
-        name: "BankFirst Financial Services", 
-        url: "https://www.bankfirstfinancialservices.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Pauline Armstrong",
-            title: "Community Development Manager",
-            email: "pauline.armstrong@bankfirstfs.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 226, 
-        name: "BankPlus", 
-        url: "https://www.bankplus.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Dewey Carpenter",
-            title: "Director Community Affairs",
-            email: "dewey.carpenter@bankplus.net",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 227, 
-        name: "Banterra Bank", 
-        url: "https://www.banterrabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Henrietta Meyer",
-            title: "VP Community Development",
-            email: "henrietta.meyer@banterra.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 228, 
-        name: "Bay Bank", 
-        url: "https://www.baybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Emmett Scott",
-            title: "Community Relations Officer",
-            email: "emmett.scott@baybanks.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 229, 
-        name: "Berkshire Bank", 
-        url: "https://www.berkshirebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Mattie Knight",
-            title: "VP Community Development",
-            email: "mattie.knight@berkshirebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 230, 
-        name: "BKD Bank", 
-        url: "https://www.bkdbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Jasper Porter",
-            title: "Community Affairs Manager",
-            email: "jasper.porter@bkdbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 231, 
-        name: "Bremer Bank", 
-        url: "https://www.bremerbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Nannie Hunter",
-            title: "Director Community Development",
-            email: "nannie.hunter@bremer.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 232, 
-        name: "Brighton Bank", 
-        url: "https://www.brightonbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Willard Cole",
-            title: "VP Community Relations",
-            email: "willard.cole@brightonbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 233, 
-        name: "Brookline Bank", 
-        url: "https://www.brooklinebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Eula Ford",
-            title: "Community Development Officer",
-            email: "eula.ford@brooklinebank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 234, 
-        name: "Business First Bank", 
-        url: "https://www.businessfirstbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Silas Bishop",
-            title: "VP Community Affairs",
-            email: "silas.bishop@businessfirstbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 235, 
-        name: "Cambridge Savings Bank", 
-        url: "https://www.cambridgesavingsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lula Harper",
-            title: "Community Development Manager",
-            email: "lula.harper@cambridgesavings.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 236, 
-        name: "Camden National Bank", 
-        url: "https://www.camdennationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Ira Stone",
-            title: "Director Community Relations",
-            email: "ira.stone@camdennational.bank",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 237, 
-        name: "Cape Cod Five Cents Savings Bank", 
-        url: "https://www.capecodfivecentssavingsbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Cora Fox",
-            title: "VP Community Development",
-            email: "cora.fox@capecodfive.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 238, 
-        name: "Capital City Bank", 
-        url: "https://www.capitalcitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Monroe Woods",
-            title: "Community Affairs Officer",
-            email: "monroe.woods@ccbg.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 239, 
-        name: "Carter Bank & Trust", 
-        url: "https://www.carterbanktrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lena Rice",
-            title: "VP Community Development",
-            email: "lena.rice@carterbankandtrust.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 240, 
-        name: "Cass Commercial Bank", 
-        url: "https://www.casscommercialbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Bert Kennedy",
-            title: "Community Relations Manager",
-            email: "bert.kennedy@cassbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 241, 
-        name: "CBI Bank & Trust", 
-        url: "https://www.cbibanktrust.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Maggie Owens",
-            title: "Director Community Development",
-            email: "maggie.owens@cbibank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 242, 
-        name: "Central Bancompany", 
-        url: "https://www.centralbancompany.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Hiram Burke",
-            title: "VP Community Affairs",
-            email: "hiram.burke@centralbancompany.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 243, 
-        name: "Central Valley Community Bank", 
-        url: "https://www.centralvalleycommunitybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Harriet Patterson",
-            title: "Community Development Officer",
-            email: "harriet.patterson@cvcb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 244, 
-        name: "Century Bank", 
-        url: "https://www.centurybank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Isaac Bradley",
-            title: "VP Community Relations",
-            email: "isaac.bradley@centurybank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 245, 
-        name: "City National Bank", 
-        url: "https://www.citynationalbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Celia Hughes",
-            title: "Community Development Manager",
-            email: "celia.hughes@cnb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 246, 
-        name: "CNB Bank", 
-        url: "https://www.cnbbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Lonnie Ryan",
-            title: "Director Community Affairs",
-            email: "lonnie.ryan@bankcnb.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 247, 
-        name: "Cogent Bank", 
-        url: "https://www.cogentbank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Hattie Foster",
-            title: "VP Community Development",
-            email: "hattie.foster@cogentbank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 248, 
-        name: "Community Bank NA", 
-        url: "https://www.communitybankna.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Elwood Long",
-            title: "Community Relations Officer",
-            email: "elwood.long@communitybankna.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 249, 
-        name: "Concordia Bank", 
-        url: "https://www.concordiabank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Sallie Coleman",
-            title: "VP Community Development",
-            email: "sallie.coleman@concordiabank.com",
-            source: "Bank Website",
-            validated: true
-        }
-    },
-    { 
-        id: 250, 
-        name: "ConnectOne Bank", 
-        url: "https://www.connectonebank.com",
-        region: "National",
-        branches: 100,
-        hasDeepResearch: false,
-        hasValidatedContact: false,
-        contact: {
-            name: "Miles Alexander",
-            title: "Community Affairs Manager",
-            email: "miles.alexander@connectonebank.com",
-            source: "Bank Website",
-            validated: true
-        }
+    {
+        "id": 1,
+        "name": "Regions Bank",
+        "url": "https://www.regionsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Candy Moore",
+            "title": "Head of Community Development",
+            "email": "candy.moore@regions.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@regionsbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 2,
+        "name": "Truist Financial",
+        "url": "https://www.truistfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Anthony L. Weekly",
+            "title": "EVP Chief CRA Officer",
+            "email": "anthony.weekly@truist.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@truistfinancial.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 3,
+        "name": "Fifth Third Bank",
+        "url": "https://www.fifththirdbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Alexandria Porter",
+            "title": "Community Development Lending Director",
+            "email": "alexandria.porter@53.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@fifththirdbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 4,
+        "name": "KeyBank",
+        "url": "https://www.keybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "David Schneider",
+            "title": "SVP Director Community Development",
+            "email": "david.schneider@key.com",
+            "source": "Bank Website",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@keybank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 5,
+        "name": "M&T Bank",
+        "url": "https://www.mtbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Gary Fusco",
+            "title": "SVP Community Development",
+            "email": "gary.fusco@mtb.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@mtbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 6,
+        "name": "Citizens Financial",
+        "url": "https://www.citizensfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Amy Obenhofer",
+            "title": "Director Community Development",
+            "email": "amy.obenhofer@citizensbank.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@citizensfinancial.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 7,
+        "name": "Huntington Bank",
+        "url": "https://www.huntingtonbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Eric C. Stachler",
+            "title": "Community Development Officer",
+            "email": "eric.stachler@huntington.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@huntingtonbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 8,
+        "name": "PNC Bank",
+        "url": "https://www.pncbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Michele Byrd Robinson",
+            "title": "VP Community Development Officer",
+            "email": "michele.robinson@pnc.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@pncbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 9,
+        "name": "U.S. Bank",
+        "url": "https://www.u.s.bank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Laura Vowell",
+            "title": "Managing Director Community Finance",
+            "email": "laura.vowell@usbank.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@u.s.bank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 10,
+        "name": "Wells Fargo",
+        "url": "https://www.wellsfargo.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Stephen Briggs",
+            "title": "Executive Director Community Relations",
+            "email": "stephen.briggs@wellsfargo.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@wellsfargo.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 11,
+        "name": "Bank of America",
+        "url": "https://www.bankofamerica.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Priya RoyChowdhury",
+            "title": "VP NYC Community Relations",
+            "email": "priya.roychowdhury@bofa.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@bankofamerica.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 12,
+        "name": "JPMorgan Chase",
+        "url": "https://www.jpmorganchase.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Seema Hingorani",
+            "title": "Head of Community Development Banking",
+            "email": "seema.hingorani@jpmchase.com",
+            "source": "Press Release",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@jpmorganchase.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 13,
+        "name": "TD Bank",
+        "url": "https://www.tdbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Will Richter",
+            "title": "VP Senior Relationship Manager",
+            "email": "will.richter@td.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@tdbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 14,
+        "name": "BMO Harris",
+        "url": "https://www.bmoharris.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": true,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Renee Stagno",
+            "title": "Business & Community Development",
+            "email": "renee.stagno@bmo.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@bmoharris.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 15,
+        "name": "Associated Bank",
+        "url": "https://www.associatedbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "LaDonna Reed",
+            "title": "SVP Director Community Accountability",
+            "email": "ladonna.reed@associatedbank.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@associatedbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 16,
+        "name": "Commerce Bank",
+        "url": "https://www.commercebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Jackie Loya-Torres",
+            "title": "Manager CRA Community Development",
+            "email": "jackie.loya-torres@commercebank.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@commercebank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 17,
+        "name": "First Horizon Bank",
+        "url": "https://www.firsthorizonbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Ken Crenshaw",
+            "title": "SVP Head of CRA",
+            "email": "ken.crenshaw@firsthorizon.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@firsthorizonbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 18,
+        "name": "Synovus Bank",
+        "url": "https://www.synovusbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": true,
+        "primaryContact": {
+            "name": "Natalie Parker",
+            "title": "Director of CRA & Community Development",
+            "email": "natalie.parker@synovus.com",
+            "source": "LinkedIn",
+            "type": "Real Person"
+        },
+        "backupContact": {
+            "email": "partnerships@synovusbank.com",
+            "type": "Department Email"
+        }
+    },
+    {
+        "id": 19,
+        "name": "BancorpSouth",
+        "url": "https://www.bancorpsouth.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bancorpsouth.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 20,
+        "name": "Hancock Whitney",
+        "url": "https://www.hancockwhitney.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@hancockwhitney.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 21,
+        "name": "Old National Bank",
+        "url": "https://www.oldnationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@oldnationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 22,
+        "name": "Cullen/Frost Bank",
+        "url": "https://www.cullen/frostbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cullen/frostbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 23,
+        "name": "BOK Financial",
+        "url": "https://www.bokfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bokfinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 24,
+        "name": "Valley National Bank",
+        "url": "https://www.valleynationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@valleynationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 25,
+        "name": "Webster Bank",
+        "url": "https://www.websterbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@websterbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 26,
+        "name": "FirstBank",
+        "url": "https://www.firstbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 27,
+        "name": "Pinnacle Financial",
+        "url": "https://www.pinnaclefinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@pinnaclefinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 28,
+        "name": "Umpqua Bank",
+        "url": "https://www.umpquabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@umpquabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 29,
+        "name": "BankUnited",
+        "url": "https://www.bankunited.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankunited.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 30,
+        "name": "Simmons Bank",
+        "url": "https://www.simmonsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@simmonsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 31,
+        "name": "Ameris Bank",
+        "url": "https://www.amerisbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@amerisbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 32,
+        "name": "Renasant Bank",
+        "url": "https://www.renasantbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@renasantbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 33,
+        "name": "Customers Bank",
+        "url": "https://www.customersbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@customersbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 34,
+        "name": "Popular Bank",
+        "url": "https://www.popularbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@popularbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 35,
+        "name": "FirstBank Puerto Rico",
+        "url": "https://www.firstbankpuertorico.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbankpuertorico.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 36,
+        "name": "Fulton Bank",
+        "url": "https://www.fultonbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@fultonbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 37,
+        "name": "First Citizens Bank",
+        "url": "https://www.firstcitizensbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstcitizensbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 38,
+        "name": "Wintrust Financial",
+        "url": "https://www.wintrustfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@wintrustfinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 39,
+        "name": "Texas Capital Bank",
+        "url": "https://www.texascapitalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@texascapitalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 40,
+        "name": "Eastern Bank",
+        "url": "https://www.easternbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@easternbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 41,
+        "name": "Home BancShares",
+        "url": "https://www.homebancshares.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@homebancshares.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 42,
+        "name": "Glacier Bancorp",
+        "url": "https://www.glacierbancorp.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@glacierbancorp.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 43,
+        "name": "Banner Bank",
+        "url": "https://www.bannerbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bannerbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 44,
+        "name": "UMB Financial",
+        "url": "https://www.umbfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@umbfinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 45,
+        "name": "Prosperity Bank",
+        "url": "https://www.prosperitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@prosperitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 46,
+        "name": "South State Bank",
+        "url": "https://www.southstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@southstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 47,
+        "name": "Atlantic Union Bank",
+        "url": "https://www.atlanticunionbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@atlanticunionbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 48,
+        "name": "First Interstate Bank",
+        "url": "https://www.firstinterstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstinterstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 49,
+        "name": "Cadence Bank",
+        "url": "https://www.cadencebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cadencebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 50,
+        "name": "Western Alliance",
+        "url": "https://www.westernalliance.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@westernalliance.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 51,
+        "name": "Pacific Premier",
+        "url": "https://www.pacificpremier.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@pacificpremier.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 52,
+        "name": "Comerica Bank",
+        "url": "https://www.comericabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@comericabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 53,
+        "name": "Zions Bank",
+        "url": "https://www.zionsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@zionsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 54,
+        "name": "Columbia Bank",
+        "url": "https://www.columbiabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@columbiabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 55,
+        "name": "HomeStreet Bank",
+        "url": "https://www.homestreetbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@homestreetbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 56,
+        "name": "ServisFirst Bank",
+        "url": "https://www.servisfirstbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@servisfirstbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 57,
+        "name": "Trustmark",
+        "url": "https://www.trustmark.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@trustmark.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 58,
+        "name": "Hope Bancorp",
+        "url": "https://www.hopebancorp.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@hopebancorp.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 59,
+        "name": "East West Bank",
+        "url": "https://www.eastwestbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@eastwestbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 60,
+        "name": "Cathay Bank",
+        "url": "https://www.cathaybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cathaybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 61,
+        "name": "First Hawaiian Bank",
+        "url": "https://www.firsthawaiianbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firsthawaiianbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 62,
+        "name": "Bank of Hawaii",
+        "url": "https://www.bankofhawaii.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofhawaii.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 63,
+        "name": "Central Pacific Bank",
+        "url": "https://www.centralpacificbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralpacificbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 64,
+        "name": "American Savings Bank",
+        "url": "https://www.americansavingsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americansavingsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 65,
+        "name": "PacWest Bancorp",
+        "url": "https://www.pacwestbancorp.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@pacwestbancorp.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 66,
+        "name": "CVB Financial",
+        "url": "https://www.cvbfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cvbfinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 67,
+        "name": "Banc of California",
+        "url": "https://www.bancofcalifornia.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bancofcalifornia.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 68,
+        "name": "Bank of Colorado",
+        "url": "https://www.bankofcolorado.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofcolorado.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 69,
+        "name": "Bank of Commerce ID",
+        "url": "https://www.bankofcommerceid.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofcommerceid.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 70,
+        "name": "Bank of Dickson",
+        "url": "https://www.bankofdickson.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofdickson.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 71,
+        "name": "Bank of Fayette County",
+        "url": "https://www.bankoffayettecounty.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankoffayettecounty.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 72,
+        "name": "Bank of Idaho",
+        "url": "https://www.bankofidaho.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofidaho.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 73,
+        "name": "Bank of Jackson Hole",
+        "url": "https://www.bankofjacksonhole.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofjacksonhole.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 74,
+        "name": "Bank of Marinette",
+        "url": "https://www.bankofmarinette.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofmarinette.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 75,
+        "name": "Bank of Ocean City",
+        "url": "https://www.bankofoceancity.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofoceancity.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 76,
+        "name": "Bank of San Juans",
+        "url": "https://www.bankofsanjuans.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofsanjuans.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 77,
+        "name": "Bank of South Carolina",
+        "url": "https://www.bankofsouthcarolina.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofsouthcarolina.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 78,
+        "name": "Bank of Stockton",
+        "url": "https://www.bankofstockton.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofstockton.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 79,
+        "name": "Bank of the Sierra",
+        "url": "https://www.bankofthesierra.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofthesierra.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 80,
+        "name": "Bank of Utah",
+        "url": "https://www.bankofutah.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofutah.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 81,
+        "name": "Bank of Wisconsin Dells",
+        "url": "https://www.bankofwisconsindells.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankofwisconsindells.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 82,
+        "name": "Bankwell",
+        "url": "https://www.bankwell.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankwell.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 83,
+        "name": "Bar Harbor Bank",
+        "url": "https://www.barharborbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@barharborbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 84,
+        "name": "Bay State Savings",
+        "url": "https://www.baystatesavings.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@baystatesavings.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 85,
+        "name": "BayCoast Bank",
+        "url": "https://www.baycoastbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@baycoastbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 86,
+        "name": "Beacon Community Bank",
+        "url": "https://www.beaconcommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@beaconcommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 87,
+        "name": "BCB Bank",
+        "url": "https://www.bcbbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bcbbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 88,
+        "name": "Bell Bank",
+        "url": "https://www.bellbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bellbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 89,
+        "name": "Benchmark Community Bank",
+        "url": "https://www.benchmarkcommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@benchmarkcommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 90,
+        "name": "Bennet Federal Savings",
+        "url": "https://www.bennetfederalsavings.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bennetfederalsavings.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 91,
+        "name": "Blue Ridge Bank",
+        "url": "https://www.blueridgebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@blueridgebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 92,
+        "name": "Blue Foundry Bank",
+        "url": "https://www.bluefoundrybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bluefoundrybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 93,
+        "name": "Busey Bank",
+        "url": "https://www.buseybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@buseybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 94,
+        "name": "Byline Bank",
+        "url": "https://www.bylinebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bylinebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 95,
+        "name": "C&F Bank",
+        "url": "https://www.cfbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cfbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 96,
+        "name": "CB&S Bank",
+        "url": "https://www.cbsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cbsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 97,
+        "name": "Cedar Rapids Bank",
+        "url": "https://www.cedarrapidsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cedarrapidsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 98,
+        "name": "Centier Bank",
+        "url": "https://www.centierbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centierbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 99,
+        "name": "Central Bank MO",
+        "url": "https://www.centralbankmo.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralbankmo.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 100,
+        "name": "Central Bank KS",
+        "url": "https://www.centralbankks.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralbankks.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 101,
+        "name": "Central Bank of Boone County",
+        "url": "https://www.centralbankofboonecounty.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralbankofboonecounty.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 102,
+        "name": "Central Trust Bank",
+        "url": "https://www.centraltrustbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centraltrustbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 103,
+        "name": "Chain Bridge Bank",
+        "url": "https://www.chainbridgebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@chainbridgebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 104,
+        "name": "Chemung Canal Trust",
+        "url": "https://www.chemungcanaltrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@chemungcanaltrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 105,
+        "name": "ChoiceOne Bank",
+        "url": "https://www.choiceonebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@choiceonebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 106,
+        "name": "City Bank Lubbock",
+        "url": "https://www.citybanklubbock.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@citybanklubbock.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 107,
+        "name": "Civista Bank",
+        "url": "https://www.civistabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@civistabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 108,
+        "name": "Claremont Savings",
+        "url": "https://www.claremontsavings.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@claremontsavings.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 109,
+        "name": "CoastalStates Bank",
+        "url": "https://www.coastalstatesbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@coastalstatesbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 110,
+        "name": "Coastal Community Bank",
+        "url": "https://www.coastalcommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@coastalcommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 111,
+        "name": "Colony Bank",
+        "url": "https://www.colonybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@colonybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 112,
+        "name": "Community Bank MS",
+        "url": "https://www.communitybankms.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@communitybankms.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 113,
+        "name": "Community Bank of Mississippi",
+        "url": "https://www.communitybankofmississippi.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@communitybankofmississippi.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 114,
+        "name": "Community National Bank TX",
+        "url": "https://www.communitynationalbanktx.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@communitynationalbanktx.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 115,
+        "name": "Community State Bank WI",
+        "url": "https://www.communitystatebankwi.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@communitystatebankwi.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 116,
+        "name": "Cornerstone Bank NE",
+        "url": "https://www.cornerstonebankne.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cornerstonebankne.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 117,
+        "name": "CrossFirst Bank",
+        "url": "https://www.crossfirstbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@crossfirstbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 118,
+        "name": "Dime Community Bank",
+        "url": "https://www.dimecommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@dimecommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 119,
+        "name": "Enterprise Bank",
+        "url": "https://www.enterprisebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@enterprisebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 120,
+        "name": "Equity Bank",
+        "url": "https://www.equitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@equitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 121,
+        "name": "Evans Bank",
+        "url": "https://www.evansbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@evansbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 122,
+        "name": "Exchange Bank CA",
+        "url": "https://www.exchangebankca.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@exchangebankca.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 123,
+        "name": "Farmers & Merchants Bank CA",
+        "url": "https://www.farmersmerchantsbankca.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@farmersmerchantsbankca.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 124,
+        "name": "Farmers National Bank OH",
+        "url": "https://www.farmersnationalbankoh.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@farmersnationalbankoh.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 125,
+        "name": "Farmers State Bank KS",
+        "url": "https://www.farmersstatebankks.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@farmersstatebankks.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 126,
+        "name": "Fidelity Bank NC",
+        "url": "https://www.fidelitybanknc.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@fidelitybanknc.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 127,
+        "name": "Fidelity Bank PA",
+        "url": "https://www.fidelitybankpa.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@fidelitybankpa.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 128,
+        "name": "FineMark National Bank",
+        "url": "https://www.finemarknationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@finemarknationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 129,
+        "name": "First Bank NJ",
+        "url": "https://www.firstbanknj.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbanknj.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 130,
+        "name": "First Bank TN",
+        "url": "https://www.firstbanktn.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbanktn.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 131,
+        "name": "First Bank & Trust SD",
+        "url": "https://www.firstbanktrustsd.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbanktrustsd.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 132,
+        "name": "First Bankers Trust",
+        "url": "https://www.firstbankerstrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstbankerstrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 133,
+        "name": "First Community Bank SC",
+        "url": "https://www.firstcommunitybanksc.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstcommunitybanksc.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 134,
+        "name": "First Community Bank VA",
+        "url": "https://www.firstcommunitybankva.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstcommunitybankva.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 135,
+        "name": "First Federal Bank OH",
+        "url": "https://www.firstfederalbankoh.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfederalbankoh.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 136,
+        "name": "First Federal Bank of Kansas City",
+        "url": "https://www.firstfederalbankofkansascity.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfederalbankofkansascity.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 137,
+        "name": "First Federal Bank of Louisiana",
+        "url": "https://www.firstfederalbankoflouisiana.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfederalbankoflouisiana.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 138,
+        "name": "First Federal Savings Evansville",
+        "url": "https://www.firstfederalsavingsevansville.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfederalsavingsevansville.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 139,
+        "name": "First Financial Bank Cincinnati",
+        "url": "https://www.firstfinancialbankcincinnati.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfinancialbankcincinnati.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 140,
+        "name": "First Financial Bank TX",
+        "url": "https://www.firstfinancialbanktx.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfinancialbanktx.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 141,
+        "name": "First Financial Bankshares",
+        "url": "https://www.firstfinancialbankshares.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstfinancialbankshares.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 142,
+        "name": "First Internet Bank",
+        "url": "https://www.firstinternetbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstinternetbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 143,
+        "name": "First National Bank PA",
+        "url": "https://www.firstnationalbankpa.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstnationalbankpa.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 144,
+        "name": "First National Bank Alaska",
+        "url": "https://www.firstnationalbankalaska.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstnationalbankalaska.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 145,
+        "name": "First National Bank Texas",
+        "url": "https://www.firstnationalbanktexas.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstnationalbanktexas.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 146,
+        "name": "First Savings Bank IN",
+        "url": "https://www.firstsavingsbankin.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstsavingsbankin.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 147,
+        "name": "First Security Bank AR",
+        "url": "https://www.firstsecuritybankar.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstsecuritybankar.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 148,
+        "name": "First Western Trust Bank",
+        "url": "https://www.firstwesterntrustbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@firstwesterntrustbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 149,
+        "name": "Flagship Bank MN",
+        "url": "https://www.flagshipbankmn.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@flagshipbankmn.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 150,
+        "name": "Frontier Bank IA",
+        "url": "https://www.frontierbankia.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@frontierbankia.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 151,
+        "name": "Gate City Bank",
+        "url": "https://www.gatecitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@gatecitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 152,
+        "name": "Georgia Banking Company",
+        "url": "https://www.georgiabankingcompany.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@georgiabankingcompany.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 153,
+        "name": "Glenwood State Bank",
+        "url": "https://www.glenwoodstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@glenwoodstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 154,
+        "name": "Great Plains State Bank",
+        "url": "https://www.greatplainsstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@greatplainsstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 155,
+        "name": "Great Rivers Bank",
+        "url": "https://www.greatriversbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@greatriversbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 156,
+        "name": "Green Dot Bank",
+        "url": "https://www.greendotbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@greendotbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 157,
+        "name": "Guaranty Bank & Trust TX",
+        "url": "https://www.guarantybanktrusttx.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@guarantybanktrusttx.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 158,
+        "name": "Gulf Coast Bank & Trust",
+        "url": "https://www.gulfcoastbanktrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@gulfcoastbanktrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 159,
+        "name": "Hawthorn Bank",
+        "url": "https://www.hawthornbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@hawthornbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 160,
+        "name": "Heartland Bank OH",
+        "url": "https://www.heartlandbankoh.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@heartlandbankoh.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 161,
+        "name": "Heritage Bank WA",
+        "url": "https://www.heritagebankwa.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@heritagebankwa.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 162,
+        "name": "Heritage Bank of Nevada",
+        "url": "https://www.heritagebankofnevada.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@heritagebankofnevada.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 163,
+        "name": "Heritage Bank MN",
+        "url": "https://www.heritagebankmn.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@heritagebankmn.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 164,
+        "name": "Highlands Community Bank",
+        "url": "https://www.highlandscommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@highlandscommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 165,
+        "name": "Home Bank LA",
+        "url": "https://www.homebankla.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@homebankla.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 166,
+        "name": "Home Bank CA",
+        "url": "https://www.homebankca.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@homebankca.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 167,
+        "name": "HomeTrust Bank",
+        "url": "https://www.hometrustbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@hometrustbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 168,
+        "name": "Hometown Bank MA",
+        "url": "https://www.hometownbankma.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@hometownbankma.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 169,
+        "name": "Horizon Bank IN",
+        "url": "https://www.horizonbankin.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@horizonbankin.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 170,
+        "name": "IncredibleBank",
+        "url": "https://www.incrediblebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@incrediblebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 171,
+        "name": "INTRUST Bank",
+        "url": "https://www.intrustbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@intrustbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 172,
+        "name": "Investar Bank",
+        "url": "https://www.investarbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@investarbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 173,
+        "name": "Iowa State Bank",
+        "url": "https://www.iowastatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@iowastatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 174,
+        "name": "Jackson County Bank",
+        "url": "https://www.jacksoncountybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@jacksoncountybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 175,
+        "name": "Johnson Bank",
+        "url": "https://www.johnsonbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@johnsonbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 176,
+        "name": "Katahdin Trust",
+        "url": "https://www.katahdintrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@katahdintrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 177,
+        "name": "Lake City Bank",
+        "url": "https://www.lakecitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@lakecitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 178,
+        "name": "Lakeland Bank NJ",
+        "url": "https://www.lakelandbanknj.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@lakelandbanknj.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 179,
+        "name": "Landmark National Bank",
+        "url": "https://www.landmarknationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@landmarknationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 180,
+        "name": "Landmark Bank MO",
+        "url": "https://www.landmarkbankmo.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@landmarkbankmo.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 181,
+        "name": "Leader Bank",
+        "url": "https://www.leaderbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@leaderbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 182,
+        "name": "Liberty Bank CT",
+        "url": "https://www.libertybankct.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@libertybankct.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 183,
+        "name": "Liberty Bank LA",
+        "url": "https://www.libertybankla.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@libertybankla.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 184,
+        "name": "Live Oak Bank",
+        "url": "https://www.liveoakbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@liveoakbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 185,
+        "name": "Lone Star National Bank",
+        "url": "https://www.lonestarnationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@lonestarnationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 186,
+        "name": "MainStreet Bank VA",
+        "url": "https://www.mainstreetbankva.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@mainstreetbankva.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 187,
+        "name": "Mauch Chunk Trust",
+        "url": "https://www.mauchchunktrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@mauchchunktrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 188,
+        "name": "Mercantile Bank MI",
+        "url": "https://www.mercantilebankmi.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@mercantilebankmi.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 189,
+        "name": "Merchants Bank VT",
+        "url": "https://www.merchantsbankvt.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@merchantsbankvt.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 190,
+        "name": "Mid Penn Bank",
+        "url": "https://www.midpennbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@midpennbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 191,
+        "name": "Middlesex Savings Bank",
+        "url": "https://www.middlesexsavingsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@middlesexsavingsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 192,
+        "name": "Midwest BankCentre",
+        "url": "https://www.midwestbankcentre.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@midwestbankcentre.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 193,
+        "name": "Mountain Valley Bank CA",
+        "url": "https://www.mountainvalleybankca.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@mountainvalleybankca.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 194,
+        "name": "NBKC Bank",
+        "url": "https://www.nbkcbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@nbkcbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 195,
+        "name": "Newtek Bank",
+        "url": "https://www.newtekbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@newtekbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 196,
+        "name": "Northfield Bank",
+        "url": "https://www.northfieldbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@northfieldbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 197,
+        "name": "Northpointe Bank",
+        "url": "https://www.northpointebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@northpointebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 198,
+        "name": "North Shore Bank WI",
+        "url": "https://www.northshorebankwi.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@northshorebankwi.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 199,
+        "name": "Northside Bank GA",
+        "url": "https://www.northsidebankga.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@northsidebankga.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 200,
+        "name": "Oakworth Capital Bank",
+        "url": "https://www.oakworthcapitalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@oakworthcapitalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 201,
+        "name": "Origin Bank",
+        "url": "https://www.originbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@originbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 202,
+        "name": "OVBC Ohio Valley Bank",
+        "url": "https://www.ovbcohiovalleybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@ovbcohiovalleybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 203,
+        "name": "Pacific City Bank",
+        "url": "https://www.pacificcitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@pacificcitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 204,
+        "name": "Park Bank WI",
+        "url": "https://www.parkbankwi.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@parkbankwi.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 205,
+        "name": "Pathward",
+        "url": "https://www.pathward.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@pathward.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 206,
+        "name": "Alabama Community Bank",
+        "url": "https://www.alabamacommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@alabamacommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 207,
+        "name": "Amerant Bank",
+        "url": "https://www.amerantbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@amerantbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 208,
+        "name": "American Bank of Commerce",
+        "url": "https://www.americanbankofcommerce.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americanbankofcommerce.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 209,
+        "name": "American National Bank TX",
+        "url": "https://www.americannationalbanktx.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americannationalbanktx.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 210,
+        "name": "American National Bank NE",
+        "url": "https://www.americannationalbankne.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americannationalbankne.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 211,
+        "name": "Ameriserv Financial Bank",
+        "url": "https://www.ameriservfinancialbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@ameriservfinancialbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 212,
+        "name": "Apple River State Bank",
+        "url": "https://www.appleriverstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@appleriverstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 213,
+        "name": "AuburnBank",
+        "url": "https://www.auburnbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@auburnbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 214,
+        "name": "Availa Bank",
+        "url": "https://www.availabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@availabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 215,
+        "name": "Axos Bank",
+        "url": "https://www.axosbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@axosbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 216,
+        "name": "Alerus Financial",
+        "url": "https://www.alerusfinancial.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@alerusfinancial.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 217,
+        "name": "American Business Bank",
+        "url": "https://www.americanbusinessbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americanbusinessbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 218,
+        "name": "American State Bank",
+        "url": "https://www.americanstatebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@americanstatebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 219,
+        "name": "Arvest Bank",
+        "url": "https://www.arvestbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@arvestbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 220,
+        "name": "Atlantic Capital Bank",
+        "url": "https://www.atlanticcapitalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@atlanticcapitalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 221,
+        "name": "Austin Bank",
+        "url": "https://www.austinbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@austinbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 222,
+        "name": "BancFirst",
+        "url": "https://www.bancfirst.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bancfirst.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 223,
+        "name": "Bank-Fund Staff Federal Credit Union",
+        "url": "https://www.bank-fundstafffederalcreditunion.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bank-fundstafffederalcreditunion.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 224,
+        "name": "Bank7",
+        "url": "https://www.bank7.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bank7.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 225,
+        "name": "BankFirst Financial Services",
+        "url": "https://www.bankfirstfinancialservices.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankfirstfinancialservices.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 226,
+        "name": "BankPlus",
+        "url": "https://www.bankplus.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bankplus.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 227,
+        "name": "Banterra Bank",
+        "url": "https://www.banterrabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@banterrabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 228,
+        "name": "Bay Bank",
+        "url": "https://www.baybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@baybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 229,
+        "name": "Berkshire Bank",
+        "url": "https://www.berkshirebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@berkshirebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 230,
+        "name": "BKD Bank",
+        "url": "https://www.bkdbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bkdbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 231,
+        "name": "Bremer Bank",
+        "url": "https://www.bremerbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@bremerbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 232,
+        "name": "Brighton Bank",
+        "url": "https://www.brightonbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@brightonbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 233,
+        "name": "Brookline Bank",
+        "url": "https://www.brooklinebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@brooklinebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 234,
+        "name": "Business First Bank",
+        "url": "https://www.businessfirstbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@businessfirstbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 235,
+        "name": "Cambridge Savings Bank",
+        "url": "https://www.cambridgesavingsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cambridgesavingsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 236,
+        "name": "Camden National Bank",
+        "url": "https://www.camdennationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@camdennationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 237,
+        "name": "Cape Cod Five Cents Savings Bank",
+        "url": "https://www.capecodfivecentssavingsbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@capecodfivecentssavingsbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 238,
+        "name": "Capital City Bank",
+        "url": "https://www.capitalcitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@capitalcitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 239,
+        "name": "Carter Bank & Trust",
+        "url": "https://www.carterbanktrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@carterbanktrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 240,
+        "name": "Cass Commercial Bank",
+        "url": "https://www.casscommercialbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@casscommercialbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 241,
+        "name": "CBI Bank & Trust",
+        "url": "https://www.cbibanktrust.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cbibanktrust.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 242,
+        "name": "Central Bancompany",
+        "url": "https://www.centralbancompany.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralbancompany.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 243,
+        "name": "Central Valley Community Bank",
+        "url": "https://www.centralvalleycommunitybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centralvalleycommunitybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 244,
+        "name": "Century Bank",
+        "url": "https://www.centurybank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@centurybank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 245,
+        "name": "City National Bank",
+        "url": "https://www.citynationalbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@citynationalbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 246,
+        "name": "CNB Bank",
+        "url": "https://www.cnbbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cnbbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 247,
+        "name": "Cogent Bank",
+        "url": "https://www.cogentbank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@cogentbank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 248,
+        "name": "Community Bank NA",
+        "url": "https://www.communitybankna.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@communitybankna.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 249,
+        "name": "Concordia Bank",
+        "url": "https://www.concordiabank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@concordiabank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
+    },
+    {
+        "id": 250,
+        "name": "ConnectOne Bank",
+        "url": "https://www.connectonebank.com",
+        "region": "National",
+        "branches": 100,
+        "hasDeepResearch": false,
+        "hasValidatedContact": false,
+        "primaryContact": {
+            "email": "partnerships@connectonebank.com",
+            "type": "Department Email"
+        },
+        "backupContact": null
     }
 ];
 
@@ -4409,7 +4017,8 @@ function renderBankCard(bank) {
                     <a href="${bank.url}" target="_blank" onclick="event.stopPropagation()">${bank.url}</a>
                     <p style="margin-top: 8px; color: #6c757d; font-size: 14px;">
                         ${bank.region} • ${bank.branches} branches
-                        ${bank.contact ? `<br><strong>Contact:</strong> ${bank.contact.name} (${bank.contact.title}) - ${bank.contact.email}` : ''}
+                        ${bank.primaryContact ? `<br><strong>Primary Contact:</strong> ${bank.primaryContact.name ? `${bank.primaryContact.name} (${bank.primaryContact.title}) - ` : ''}${bank.primaryContact.email}${bank.primaryContact.type ? ` <span style="font-size:11px;background:#d1ecf1;padding:2px 6px;border-radius:4px;">${bank.primaryContact.type}</span>` : ''}` : ''}
+                        ${bank.backupContact ? `<br><strong>Backup Contact:</strong> ${bank.backupContact.email} <span style="font-size:11px;background:#f8f9fa;padding:2px 6px;border-radius:4px;">${bank.backupContact.type}</span>` : ''}
                     </p>
                     ${timingDisplay}
                 </div>
